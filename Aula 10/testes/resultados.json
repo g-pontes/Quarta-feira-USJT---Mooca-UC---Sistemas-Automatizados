@@ -1,0 +1,1268 @@
+{
+ "verificado_em": "2026-11-22T03:32:23Z",
+ "modo": "final",
+ "testes": {
+  "T01": {
+   "obtido": "resposta dados com [550, 17052, 52429]; SP_NIVEL 55,0 % Good; TEMP_REAL 78,4 °C Good; escala: 0 → 0,0 % Good; 500 → 50,0 % Good; 1000 → 100,0 % Good; 1001 → 100,1 % UncertainEngineeringUnitsExceeded",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "resposta": "dados",
+    "registradores": [
+     550,
+     17052,
+     52429
+    ],
+    "SP_NIVEL": [
+     55.0,
+     "Good"
+    ],
+    "TEMP_REAL": [
+     78.4,
+     "Good"
+    ],
+    "escala": [
+     [
+      0,
+      0.0,
+      "Good"
+     ],
+     [
+      500,
+      50.0,
+      "Good"
+     ],
+     [
+      1000,
+      100.0,
+      "Good"
+     ],
+     [
+      1001,
+      100.1,
+      "UncertainEngineeringUnitsExceeded"
+     ]
+    ]
+   }
+  },
+  "T02": {
+   "obtido": "FC03 offset 3 qtd 1: exceção 02; FC03 offset 2 qtd 2: exceção 02; função de resposta 83h; valores entregues: 0",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "pedidos": [
+     [
+      "03",
+      3,
+      1,
+      "exceção 02"
+     ],
+     [
+      "03",
+      2,
+      2,
+      "exceção 02"
+     ]
+    ],
+    "funcao_resposta": "83h",
+    "valores_entregues": 0
+   }
+  },
+  "T03": {
+   "obtido": "20:00:00 78,4 Good (SourceTimestamp 20:00:00, última leitura boa 20:00:00); 20:00:01 78,4 UncertainNoCommunicationLastUsableValue (SourceTimestamp 20:00:01, última leitura boa 20:00:00); 20:00:02 78,4 UncertainNoCommunicationLastUsableValue (SourceTimestamp 20:00:02, última leitura boa 20:00:00); 20:00:03 78,4 BadCommunicationError (SourceTimestamp 20:00:03, última leitura boa 20:00:00); 20:00:04 78,4 Good (SourceTimestamp 20:00:04, última leitura boa 20:00:04); publicações: GOOD ts 20:00:00 valueTs 20:00:00, UNCERTAIN ts 20:00:01 valueTs 20:00:00, BAD ts 20:00:03 valueTs 20:00:00, GOOD ts 20:00:04 valueTs 20:00:04; PUBACK 0x00 0x00 0x00 0x00; no consumidor (GOOD, UNCERTAIN, BAD, reentrega do BAD, GOOD): alarme-t101: avalia, não avalia, rejeita, descarta, avalia; historiador: grava, grava com marca, não como medição válida, grava só o evento de qualidade, descarta, grava; hmi-linha1: usa, exibe com marca, rejeita, descarta, usa; manutencao: usa, exibe com marca, rejeita, descarta, usa",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "status": [
+     [
+      "20:00:00",
+      78.4,
+      "Good",
+      "20:00:00",
+      "20:00:00"
+     ],
+     [
+      "20:00:01",
+      78.4,
+      "UncertainNoCommunicationLastUsableValue",
+      "20:00:01",
+      "20:00:00"
+     ],
+     [
+      "20:00:02",
+      78.4,
+      "UncertainNoCommunicationLastUsableValue",
+      "20:00:02",
+      "20:00:00"
+     ],
+     [
+      "20:00:03",
+      78.4,
+      "BadCommunicationError",
+      "20:00:03",
+      "20:00:00"
+     ],
+     [
+      "20:00:04",
+      78.4,
+      "Good",
+      "20:00:04",
+      "20:00:04"
+     ]
+    ],
+    "payloads": [
+     [
+      "GOOD",
+      "2026-11-10T20:00:00Z",
+      "2026-11-10T20:00:00Z"
+     ],
+     [
+      "UNCERTAIN",
+      "2026-11-10T20:00:01Z",
+      "2026-11-10T20:00:00Z"
+     ],
+     [
+      "BAD",
+      "2026-11-10T20:00:03Z",
+      "2026-11-10T20:00:00Z"
+     ],
+     [
+      "GOOD",
+      "2026-11-10T20:00:04Z",
+      "2026-11-10T20:00:04Z"
+     ]
+    ],
+    "puback": [
+     "0x00",
+     "0x00",
+     "0x00",
+     "0x00"
+    ],
+    "consumidores": {
+     "alarme-t101": [
+      "avalia",
+      "não avalia",
+      "rejeita",
+      "descarta",
+      "avalia"
+     ],
+     "historiador": [
+      "grava",
+      "grava com marca, não como medição válida",
+      "grava só o evento de qualidade",
+      "descarta",
+      "grava"
+     ],
+     "hmi-linha1": [
+      "usa",
+      "exibe com marca",
+      "rejeita",
+      "descarta",
+      "usa"
+     ],
+     "manutencao": [
+      "usa",
+      "exibe com marca",
+      "rejeita",
+      "descarta",
+      "usa"
+     ]
+    }
+   }
+  },
+  "T04": {
+   "obtido": "casam: fabrica/linha1/tanque101/temperatura, fabrica/linha1/forno02/temperatura; temperatura do T-101 entregue a alarme-t101, historiador, hmi-linha1, manutencao; motor03/estado entregue a ninguém",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "casam": [
+     "fabrica/linha1/tanque101/temperatura",
+     "fabrica/linha1/forno02/temperatura"
+    ],
+    "entregue_temperatura_t101": [
+     "alarme-t101",
+     "historiador",
+     "hmi-linha1",
+     "manutencao"
+    ],
+    "entregue_motor03_estado": []
+   }
+  },
+  "T05": {
+   "obtido": "às 20:00:05 recebe 3 retidas (estado, nivel, temperatura), atual; com expiração, às 20:00:40 recebe 0; sem expiração, 3, desatualizado",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "recebidas": [
+     "fabrica/linha1/tanque101/estado",
+     "fabrica/linha1/tanque101/nivel",
+     "fabrica/linha1/tanque101/temperatura"
+    ],
+    "situacao": "atual",
+    "variante_com_expiracao": [],
+    "variante_sem_expiracao": {
+     "recebidas": [
+      "fabrica/linha1/tanque101/estado",
+      "fabrica/linha1/tanque101/nivel",
+      "fabrica/linha1/tanque101/temperatura"
+     ],
+     "situacao": "desatualizado"
+    }
+   }
+  },
+  "T06": {
+   "obtido": "PUBACK 0x87; SUBACK 0x87; mensagens roteadas: 0; registros de segurança: 2",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "publish": "0x87",
+    "subscribe": "0x87",
+    "roteadas": 0,
+    "registros": 2
+   }
+  },
+  "T07": {
+   "obtido": "Good; transações [['06', 0, 550, 'eco']]; leitura de volta 55,0 % Good",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "status": "Good",
+    "transacoes": [
+     [
+      "06",
+      0,
+      550,
+      "eco"
+     ]
+    ],
+    "leitura": [
+     55.0,
+     "Good"
+    ]
+   }
+  },
+  "T08": {
+   "obtido": "BadOutOfRange; transações []; setpoint 55,0 %",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "status": "BadOutOfRange",
+    "transacoes": [],
+    "setpoint": 55.0
+   }
+  },
+  "T09": {
+   "obtido": "pub-t101 → T101.LevelSP: BadUserAccessDenied; hmi-linha1 → T101.Temp: BadNotWritable; transações []",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "pub-t101 T101.LevelSP": "BadUserAccessDenied",
+    "hmi-linha1 T101.Temp": "BadNotWritable",
+    "transacoes": []
+   }
+  },
+  "T10": {
+   "obtido": "ABCD 78,4 °C Good; CDAB -107615456 °C UncertainEngineeringUnitsExceeded; palavra baixa 0000h trocada: -20,0 → 0,0 Good; 25,0 → 0,0 Good; 150,0 → 0,0 Good",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "ABCD": [
+     78.4,
+     "Good"
+    ],
+    "CDAB": [
+     -107615456.0,
+     "UncertainEngineeringUnitsExceeded"
+    ],
+    "palavra_baixa_zero": [
+     [
+      -20.0,
+      0.0,
+      "Good"
+     ],
+     [
+      25.0,
+      0.0,
+      "Good"
+     ],
+     [
+      150.0,
+      0.0,
+      "Good"
+     ]
+    ]
+   }
+  },
+  "T11": {
+   "obtido": "transações [['05', 0, 65280, 'eco']]; P101.Run = false; HMI: bomba parada",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "transacoes": [
+     [
+      "05",
+      0,
+      65280,
+      "eco"
+     ]
+    ],
+    "P101.Run": false,
+    "hmi": "bomba parada"
+   }
+  },
+  "T12": {
+   "obtido": "recebidas 3; gravadas 2; descartadas 1",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "recebidas": 3,
+    "gravadas": 2,
+    "descartadas": 1
+   }
+  },
+  "T13": {
+   "obtido": "entregues durante a falha: 0; HMI marca desatualizado às 20:01:31; na volta publica 3 (estado 1 ts 20:02:00, nivel 62,5 ts 20:02:00, temperatura 80,0 ts 20:02:00); valor, ts e valueTs de leituras do gateway: sim; HMI na volta: usa 80,0 °C, ts 20:02:00",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "entregues_durante": 0,
+    "desatualizado_em": "20:01:31",
+    "republicadas": [
+     [
+      "fabrica/linha1/tanque101/estado",
+      "2026-11-10T20:02:00Z",
+      1
+     ],
+     [
+      "fabrica/linha1/tanque101/nivel",
+      "2026-11-10T20:02:00Z",
+      62.5
+     ],
+     [
+      "fabrica/linha1/tanque101/temperatura",
+      "2026-11-10T20:02:00Z",
+      80.0
+     ]
+    ],
+    "origem_no_gateway": true,
+    "hmi_depois": [
+     "usa",
+     80.0,
+     "2026-11-10T20:02:00Z"
+    ]
+   }
+  },
+  "T14": {
+   "obtido": "sessão da HMI: encerrada → restabelecida; 20:05:20 — BadNoCommunication; 20:05:21 78,4 Good; publicação: parada → retomada",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "sessao_hmi": [
+     "encerrada",
+     "restabelecida"
+    ],
+    "status": [
+     [
+      "20:05:20",
+      null,
+      "BadNoCommunication"
+     ],
+     [
+      "20:05:21",
+      78.4,
+      "Good"
+     ]
+    ],
+    "publicacao": [
+     "parada",
+     "retomada"
+    ]
+   }
+  },
+  "T15": {
+   "obtido": "OPC UA: BadCertificateTimeInvalid; MQTT: TLS recusado; transações: 0",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "opcua": "BadCertificateTimeInvalid",
+    "mqtt": "TLS recusado",
+    "transacoes": 0
+   }
+  },
+  "T16": {
+   "obtido": "schemaVersion 2: rejeitado; unit degF: rejeitado; sem quality: rejeitado; medições aceitas: 0",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "schemaVersion 2": "rejeitado",
+    "unit degF": "rejeitado",
+    "sem quality": "rejeitado",
+    "medicoes": 0
+   }
+  },
+  "T17": {
+   "obtido": "BRK-01 → CLP-T101:502 negado; GW-T101 → CLP-T101:502 permitido (R1); HIST-01 → CLP-T101:502 negado; HMI-L1 → CLP-T101:502 negado; PUB-T101 → CLP-T101:502 negado",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "BRK-01": "negado",
+    "GW-T101": "permitido (R1)",
+    "HIST-01": "negado",
+    "HMI-L1": "negado",
+    "PUB-T101": "negado"
+   }
+  },
+  "T18": {
+   "obtido": "transições: 75,5 HIGH, 72,9 NORMAL; amostras não avaliadas: 1",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "transicoes": [
+     [
+      75.5,
+      "HIGH"
+     ],
+     [
+      72.9,
+      "NORMAL"
+     ]
+    ],
+    "nao_avaliadas": 1
+   }
+  },
+  "T19": {
+   "obtido": "20:00:00 78,4 Good (SourceTimestamp 20:00:00, última amostra Good 20:00:00); 20:00:01 151,0 UncertainEngineeringUnitsExceeded (SourceTimestamp 20:00:01, última amostra Good 20:00:00); 20:00:02 78,4 UncertainNoCommunicationLastUsableValue (SourceTimestamp 20:00:02, última amostra Good 20:00:00); publicações: GOOD 78,4 ts 20:00:00 valueTs 20:00:00, UNCERTAIN 151,0 ts 20:00:01 valueTs 20:00:01, UNCERTAIN 78,4 ts 20:00:02 valueTs 20:00:00; HMI: usa 78,4, exibe com marca 151,0, exibe com marca 78,4",
+   "conclusao": "aprovado",
+   "estruturado": {
+    "status": [
+     [
+      "20:00:00",
+      78.4,
+      "Good",
+      "20:00:00",
+      "20:00:00"
+     ],
+     [
+      "20:00:01",
+      151.0,
+      "UncertainEngineeringUnitsExceeded",
+      "20:00:01",
+      "20:00:00"
+     ],
+     [
+      "20:00:02",
+      78.4,
+      "UncertainNoCommunicationLastUsableValue",
+      "20:00:02",
+      "20:00:00"
+     ]
+    ],
+    "payloads": [
+     [
+      "GOOD",
+      78.4,
+      "2026-11-10T20:00:00Z",
+      "2026-11-10T20:00:00Z"
+     ],
+     [
+      "UNCERTAIN",
+      151.0,
+      "2026-11-10T20:00:01Z",
+      "2026-11-10T20:00:01Z"
+     ],
+     [
+      "UNCERTAIN",
+      78.4,
+      "2026-11-10T20:00:02Z",
+      "2026-11-10T20:00:00Z"
+     ]
+    ],
+    "hmi": [
+     [
+      "usa",
+      78.4
+     ],
+     [
+      "exibe com marca",
+      151.0
+     ],
+     [
+      "exibe com marca",
+      78.4
+     ]
+    ]
+   }
+  }
+ },
+ "roteamento": {
+  "RT01": "SIM",
+  "RT02": "NÃO",
+  "RT03": "SIM",
+  "RT04": "NÃO",
+  "RT05": "SIM",
+  "RT06": "SIM",
+  "RT07": "NÃO",
+  "RT08": "NÃO",
+  "RT09": "SIM",
+  "RT10": "SIM",
+  "RT11": "NÃO",
+  "RT12": "NÃO",
+  "RT13": "NÃO",
+  "RT14": "NÃO"
+ },
+ "curingas": {
+  "fabrica/linha1/temperatura | fabrica/+/temperatura": "SIM",
+  "fabrica/linha1/temperatura | fabrica/linha1/#": "SIM",
+  "fabrica/linha1/temperatura | fabrica/linha1/tanque101/temperatura": "NÃO",
+  "fabrica/linha1/tanque101/temperatura | fabrica/+/temperatura": "NÃO",
+  "fabrica/linha1/tanque101/temperatura | fabrica/linha1/#": "SIM",
+  "fabrica/linha1/tanque101/temperatura | fabrica/linha1/tanque101/temperatura": "SIM",
+  "fabrica/linha2/temperatura | fabrica/+/temperatura": "SIM",
+  "fabrica/linha2/temperatura | fabrica/linha1/#": "NÃO",
+  "fabrica/linha2/temperatura | fabrica/linha1/tanque101/temperatura": "NÃO",
+  "fabrica/linha1 | fabrica/+/temperatura": "NÃO",
+  "fabrica/linha1 | fabrica/linha1/#": "SIM",
+  "fabrica/linha1 | fabrica/linha1/tanque101/temperatura": "NÃO",
+  "fabrica/temperatura | fabrica/+/temperatura": "NÃO",
+  "fabrica/temperatura | fabrica/linha1/#": "NÃO",
+  "fabrica/temperatura | fabrica/linha1/tanque101/temperatura": "NÃO",
+  "planta/linha1/temperatura | fabrica/+/temperatura": "NÃO",
+  "planta/linha1/temperatura | fabrica/linha1/#": "NÃO",
+  "planta/linha1/temperatura | fabrica/linha1/tanque101/temperatura": "NÃO",
+  "fabrica/linha1/estado | fabrica/+/temperatura": "NÃO",
+  "fabrica/linha1/estado | fabrica/linha1/#": "SIM",
+  "fabrica/linha1/estado | fabrica/linha1/tanque101/temperatura": "NÃO",
+  "fabrica//temperatura | fabrica/+/temperatura": "SIM",
+  "fabrica//temperatura | fabrica/linha1/#": "NÃO",
+  "fabrica//temperatura | fabrica/linha1/tanque101/temperatura": "NÃO",
+  "Fabrica/linha1/temperatura | fabrica/+/temperatura": "NÃO",
+  "Fabrica/linha1/temperatura | fabrica/linha1/#": "NÃO",
+  "Fabrica/linha1/temperatura | fabrica/linha1/tanque101/temperatura": "NÃO",
+  "fabrica/linha1/tanque101/temperatura/max | fabrica/+/temperatura": "NÃO",
+  "fabrica/linha1/tanque101/temperatura/max | fabrica/linha1/#": "SIM",
+  "fabrica/linha1/tanque101/temperatura/max | fabrica/linha1/tanque101/temperatura": "NÃO"
+ },
+ "assinaturas": {
+  "hmi-linha1 fabrica/linha1/+/temperatura": "sim",
+  "historiador fabrica/+/+/temperatura": "sim",
+  "alarme-t101 fabrica/linha1/tanque101/#": "sim",
+  "manutencao fabrica/linha1/tanque101/#": "sim"
+ },
+ "contagens": {
+  "variaveis": 5,
+  "nos_opcua": 6,
+  "topicos": 4,
+  "clientes": 5,
+  "fluxos": 9,
+  "regras_fw": 8,
+  "requisicoes": 16,
+  "conversoes": 16,
+  "roteamento": 14,
+  "curingas": 30,
+  "riscos": 8
+ },
+ "regressao_mqtt": {
+  "exemplos": 19,
+  "falhas": [],
+  "mutantes_reprovados": {
+   "+ em vários níveis": true,
+   "# sem o nível pai": true,
+   "curinga casa com $": true,
+   "sem diferenciar maiúsculas": true
+  },
+  "universo": 9332,
+  "filtros": 26,
+  "discordancias": 0,
+  "contencao_falsa": 0,
+  "pares_contidos": 108
+ },
+ "mutantes_simulador": {
+  "gateway congela o SourceTimestamp na última leitura boa (T03)": true,
+  "publisher dá ts novo à amostra guardada, sem leitura nova (T13)": true,
+  "publisher publica na volta o ts certo com outro valor, 24,0 °C (T13)": true,
+  "gateway trata a leitura fora da faixa como amostra Good (T19)": true
+ },
+ "excel": {
+  "celulas_conferidas": 524,
+  "calculado_em": "2026-11-22T03:31:40Z",
+  "excel": "Microsoft Excel 16.0",
+  "sha256": {
+   "modbus/mapa_modbus.xlsx": "30690bf7e556609701aef07a820e705d66825d94d95a825057fe939eb03d68b0",
+   "mqtt/roteamento.xlsx": "c8382d9742026c1e0502f437be6bc52267f3d7b008ab0380a50d28e60a01ea20",
+   "planilha/TP10-integracao-T101.xlsx": "2f8baa85973c57e4ee9f3f5a1994b5cab2d23fc00cfe02420d8467eb053e785b"
+  }
+ },
+ "auto_auditoria": {
+  "D01 offset de SP_NIVEL com base 40000": {
+   "regras_esperadas": [
+    "S2.offset"
+   ],
+   "achadas": [
+    "S1.unica",
+    "S2.offset",
+    "T.T01",
+    "T.T07",
+    "T.T08"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "SP_NIVEL: base 40000 ≠ 40001 da área Holding Register"
+   ]
+  },
+  "D02 TEMP_REAL com comprimento 1": {
+   "regras_esperadas": [
+    "S2.float"
+   ],
+   "achadas": [
+    "R.requisicoes",
+    "S1.unica",
+    "S2.float",
+    "S2.servidor",
+    "T.T01",
+    "T.T03",
+    "T.T07",
+    "T.T08",
+    "T.T11",
+    "T.T13",
+    "T.T14",
+    "T.T19"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "TEMP_REAL: FLOAT32 precisa de comprimento 2 e ordem declarada",
+    "TEMP_REAL: referências ocupadas «40002–40003» ≠ «40002»"
+   ]
+  },
+  "D03 TEMP_REAL sem ordem de palavras": {
+   "regras_esperadas": [
+    "S2.float"
+   ],
+   "achadas": [
+    "S1.unica",
+    "S2.float",
+    "S3.conversao"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "TEMP_REAL: FLOAT32 precisa de comprimento 2 e ordem declarada"
+   ]
+  },
+  "D04 escrita FC06 em input register": {
+   "regras_esperadas": [
+    "S2.escrita",
+    "S2.funcao"
+   ],
+   "achadas": [
+    "S1.unica",
+    "S2.escrita",
+    "S2.funcao"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "LT101_RAW: escrita 06 incompatível com Input Register",
+    "LT101_RAW: acesso R incoerente com a função de escrita"
+   ]
+  },
+  "D05 entrada discreta gravável": {
+   "regras_esperadas": [
+    "S2.escrita"
+   ],
+   "achadas": [
+    "S1.unica",
+    "S2.escrita"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "P101_RUN: acesso RW incoerente com a função de escrita",
+    "P101_RUN: Discrete Input é somente leitura"
+   ]
+  },
+  "D06 origem inexistente": {
+   "regras_esperadas": [
+    "S1.origem"
+   ],
+   "achadas": [
+    "S1.origem",
+    "S1.unica",
+    "T.T01",
+    "T.T03",
+    "T.T07",
+    "T.T08",
+    "T.T11",
+    "T.T13",
+    "T.T14",
+    "T.T19"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "ns=2;s=T101.Temp: origem 40005 não existe no mapa"
+   ]
+  },
+  "D07 medição gravável": {
+   "regras_esperadas": [
+    "S3.acesso"
+   ],
+   "achadas": [
+    "S1.unica",
+    "S3.acesso",
+    "T.T09"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "ns=2;s=T101.Temp: gravável no OPC UA, mas a origem TEMP_REAL não aceita escrita",
+    "ns=2;s=T101.Temp: medição gravável"
+   ]
+  },
+  "D08 papel acima do AccessLevel": {
+   "regras_esperadas": [
+    "S3.papel"
+   ],
+   "achadas": [
+    "S1.unica",
+    "S3.papel"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "ns=2;s=T101.Temp: papel operador acima do AccessLevel"
+   ]
+  },
+  "D09 NodeId repetido": {
+   "regras_esperadas": [
+    "S3.nodeid"
+   ],
+   "achadas": [
+    "R.conversao",
+    "S1.topico",
+    "S1.unica",
+    "S1.var",
+    "S3.nodeid",
+    "T.T13"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "NodeId inválido ou repetido: ns=2;s=T101.Temp"
+   ]
+  },
+  "D10 unidade faltando": {
+   "regras_esperadas": [
+    "S3.campos"
+   ],
+   "achadas": [
+    "S1.unica",
+    "S3.campos"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "ns=2;s=T101.Temp: campo unidade vazio"
+   ]
+  },
+  "D11 curinga em nome de tópico": {
+   "regras_esperadas": [
+    "S4.topico"
+   ],
+   "achadas": [
+    "S1.topico",
+    "S1.unica",
+    "S4.topico",
+    "T.T03",
+    "T.T05",
+    "T.T12",
+    "T.T13",
+    "T.T19"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "tópico fora da convenção ou com curinga: fabrica/linha1/+/temperatura"
+   ]
+  },
+  "D12 # no meio do filtro": {
+   "regras_esperadas": [
+    "S4.filtro"
+   ],
+   "achadas": [
+    "S1.ids",
+    "S1.rastro",
+    "S4.filtro",
+    "T.T03",
+    "T.T04"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "historiador: filtro inválido 'fabrica/#/temperatura'"
+   ]
+  },
+  "D13 alarme retido": {
+   "regras_esperadas": [
+    "S4.retain"
+   ],
+   "achadas": [
+    "S1.unica",
+    "S4.retain",
+    "T.T05",
+    "T.T13"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "fabrica/linha1/tanque101/alarme: evento não pode ser retido"
+   ]
+  },
+  "D14 ACL da planta inteira": {
+   "regras_esperadas": [
+    "S4.acl_ampla"
+   ],
+   "achadas": [
+    "S1.unica",
+    "S4.acl_ampla"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "hmi-linha1: fabrica/# cobre a planta inteira"
+   ]
+  },
+  "D15 HMI assina estados de motores": {
+   "regras_esperadas": [
+    "T.T04"
+   ],
+   "achadas": [
+    "S1.ids",
+    "S1.rastro",
+    "S1.unica",
+    "T.T04",
+    "T.T13"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "obtido {\"casam\": [\"fabrica/linha1/tanque101/temperatura\", \"fabrica/linha1/forno02/temperatura\"], \"entregue_temperatura_t101\": [\"alarme-t101\", \"historiador\", \"hmi-linha1\", \"manutencao\"], \"entregue_motor03_estado\": [\"hmi-l"
+   ]
+  },
+  "D16 fluxo broker → CLP": {
+   "regras_esperadas": [
+    "S5.fluxo_regra",
+    "S5.lateral"
+   ],
+   "achadas": [
+    "S5.fluxo_regra",
+    "S5.lateral",
+    "T.T15"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "fluxo F6 BRK-01 → CLP-T101: firewall negar (N1), diagrama R3",
+    "fluxo F6: BRK-01 alcança o controle"
+   ]
+  },
+  "D17 MQTT sem TLS": {
+   "regras_esperadas": [
+    "S5.tls"
+   ],
+   "achadas": [
+    "S5.fluxo_regra",
+    "S5.tls"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "fluxo F2: MQTT sem TLS 8883"
+   ]
+  },
+  "D18 senha no README": {
+   "regras_esperadas": [
+    "S5.segredo"
+   ],
+   "achadas": [
+    "S5.segredo"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "README.md: possível credencial ((?i)\\b(senha|password|passwd|pwd)\\s*[:=])"
+   ]
+  },
+  "D19 esperado adulterado": {
+   "regras_esperadas": [
+    "E.texto"
+   ],
+   "achadas": [
+    "E.texto",
+    "S1.unica"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "T03: estímulo ou esperado diferente da referência"
+   ]
+  },
+  "D20 escala errada": {
+   "regras_esperadas": [
+    "S3.conversao",
+    "T.T01"
+   ],
+   "achadas": [
+    "R.conversao",
+    "S1.unica",
+    "S3.conversao"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "ns=2;s=T101.LevelSP: conversão 'bruto*0.1' ≠ escala do mapa 0.01"
+   ]
+  },
+  "D21 planilha única diferente": {
+   "regras_esperadas": [
+    "S1.unica"
+   ],
+   "achadas": [
+    "S1.unica"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "aba OPC_UA da planilha única ≠ opcua/tags_opcua.csv"
+   ]
+  },
+  "D22 quality opcional": {
+   "regras_esperadas": [
+    "S4.contrato",
+    "T.T16"
+   ],
+   "achadas": [
+    "S4.contrato",
+    "T.T16"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "campo quality precisa ser obrigatório",
+    "obtido {\"schemaVersion 2\": \"rejeitado\", \"unit degF\": \"rejeitado\", \"sem quality\": \"usa\", \"medicoes\": 1} ≠ esperado {\"schemaVersion 2\": \"rejeitado\", \"unit degF\": \"rejeitado\", \"sem quality\": \"rejeitado\", \"medicoes\": 0}"
+   ]
+  },
+  "D23 publisher fora da sua raiz": {
+   "regras_esperadas": [
+    "S4.acl_ampla",
+    "S4.publicador"
+   ],
+   "achadas": [
+    "S1.ids",
+    "S1.unica",
+    "S4.publicador"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "pub-t101: PUBLISH fabrica/+/+/# fora de fabrica/linha1/tanque101/#"
+   ]
+  },
+  "D24 regra Serviços → Controle": {
+   "regras_esperadas": [
+    "S5.lateral",
+    "T.T17"
+   ],
+   "achadas": [
+    "S5.lateral",
+    "T.T17"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "firewall permite HMI-L1 → CLP-T101 (Modbus TCP 502)",
+    "obtido {\"BRK-01\": \"negado\", \"GW-T101\": \"permitido (R1)\", \"HIST-01\": \"negado\", \"HMI-L1\": \"permitido (R9)\", \"PUB-T101\": \"negado\"} ≠ esperado {\"BRK-01\": \"negado\", \"GW-T101\": \"permitido (R1)\", \"HIST-01\": \"negado\", \"HMI-L1\": "
+   ]
+  },
+  "D25 HMI usa valor BAD": {
+   "regras_esperadas": [
+    "T.T03"
+   ],
+   "achadas": [
+    "T.T03"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "obtido {\"status\": [[\"20:00:00\", 78.4, \"Good\", \"20:00:00\", \"20:00:00\"], [\"20:00:01\", 78.4, \"UncertainNoCommunicationLastUsableValue\", \"20:00:01\", \"20:00:00\"], [\"20:00:02\", 78.4, \"UncertainNoCommunicationLastUsableValue\", "
+   ]
+  },
+  "D26 ordem CDAB no mapa": {
+   "regras_esperadas": [
+    "S3.conversao",
+    "T.T01"
+   ],
+   "achadas": [
+    "S1.unica",
+    "S3.conversao"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "ns=2;s=T101.Temp: conversão 'FLOAT32 ABCD' ≠ ordem do mapa CDAB"
+   ]
+  },
+  "D27 servidor com FC16": {
+   "regras_esperadas": [
+    "R.requisicoes"
+   ],
+   "achadas": [
+    "R.requisicoes"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "R06: esperado exceção 01, simulador eco"
+   ]
+  },
+  "D28 requisição com esperado errado": {
+   "regras_esperadas": [
+    "R.requisicoes"
+   ],
+   "achadas": [
+    "R.requisicoes"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "R02: esperado dados, simulador exceção 02"
+   ]
+  },
+  "D29 cliente com outro nome no diagrama": {
+   "regras_esperadas": [
+    "S1.ids"
+   ],
+   "achadas": [
+    "S1.ids"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "ACL historiador: nó HIST-01 ausente no diagrama ou com outro cliente",
+    "HIST-01: cliente historian sem ACL",
+    "fluxo F3: SUBSCRIBE fabrica/+/+/temperatura não é a assinatura de historian"
+   ]
+  },
+  "D30 rastreabilidade sem um assinante": {
+   "regras_esperadas": [
+    "S1.rastro"
+   ],
+   "achadas": [
+    "S1.rastro"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "ns=2;s=T101.Temp: quem recebe fabrica/linha1/tanque101/temperatura — página 2 «alarme-t101, historiador, hmi-linha1», aba Tópicos «alarme-t101, historiador, hmi-linha1, manutencao», calculado «alarme-t101, historiador, h"
+   ]
+  },
+  "D31 curinga com esperado errado": {
+   "regras_esperadas": [
+    "R.curingas"
+   ],
+   "achadas": [
+    "R.curingas"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "fabrica//temperatura × fabrica/+/temperatura: esperado NÃO, obtido SIM"
+   ]
+  },
+  "D32 retida sem expiração": {
+   "regras_esperadas": [
+    "S4.retain",
+    "T.T05"
+   ],
+   "achadas": [
+    "S1.unica",
+    "S4.retain",
+    "T.T05"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "fabrica/linha1/tanque101/temperatura: estado atual precisa de RETAIN com expiração",
+    "fabrica/linha1/tanque101/nivel: estado atual precisa de RETAIN com expiração",
+    "fabrica/linha1/tanque101/estado: estado atual precisa de RETAIN com expiração"
+   ]
+  },
+  "D33 sem a regra R2": {
+   "regras_esperadas": [
+    "S5.fluxo_regra"
+   ],
+   "achadas": [
+    "S5.fluxo_regra"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "fluxo F2 HMI-L1 → BRK-01: firewall negar (N0), diagrama R2",
+    "fluxo F3 HIST-01 → BRK-01: firewall negar (N0), diagrama R2",
+    "fluxo F4 ALM-T101 → BRK-01: firewall negar (N0), diagrama R2"
+   ]
+  },
+  "D34 um risco só": {
+   "regras_esperadas": [
+    "S6.riscos"
+   ],
+   "achadas": [
+    "S6.riscos"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "menos de dois riscos"
+   ]
+  },
+  "D35 HMI sem papel de Operador": {
+   "regras_esperadas": [
+    "T.T07",
+    "T.T11"
+   ],
+   "achadas": [
+    "T.T07",
+    "T.T08",
+    "T.T11"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "obtido {\"status\": \"BadUserAccessDenied\", \"transacoes\": [], \"leitura\": [50.0, \"Good\"]} ≠ esperado {\"status\": \"Good\", \"transacoes\": [[\"06\", 0, 550, \"eco\"]], \"leitura\": [55.0, \"Good\"]}",
+    "obtido {\"transacoes\": [], \"P101.Run\": false, \"hmi\": \"bomba parada\"} ≠ esperado {\"transacoes\": [[\"05\", 0, 65280, \"eco\"]], \"P101.Run\": false, \"hmi\": \"bomba parada\"}"
+   ]
+  },
+  "D36 consumidor aceita duplicata": {
+   "regras_esperadas": [
+    "T.T12"
+   ],
+   "achadas": [
+    "T.T03",
+    "T.T12"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "obtido {\"recebidas\": 3, \"gravadas\": 3, \"descartadas\": 3} ≠ esperado {\"recebidas\": 3, \"gravadas\": 2, \"descartadas\": 1}"
+   ]
+  },
+  "D37 histerese removida": {
+   "regras_esperadas": [
+    "T.T18"
+   ],
+   "achadas": [
+    "S1.unica",
+    "T.T18"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "obtido {\"transicoes\": [[75.5, \"HIGH\"], [74.5, \"NORMAL\"]], \"nao_avaliadas\": 1} ≠ esperado {\"transicoes\": [[75.5, \"HIGH\"], [72.9, \"NORMAL\"]], \"nao_avaliadas\": 1}"
+   ]
+  },
+  "D38 setpoint sem faixa": {
+   "regras_esperadas": [
+    "S3.campos",
+    "T.T08"
+   ],
+   "achadas": [
+    "R.conversao",
+    "S1.unica",
+    "S3.campos",
+    "T.T01",
+    "T.T08"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "ns=2;s=T101.LevelSP: campo faixa vazio",
+    "obtido {\"status\": \"Good\", \"transacoes\": [[\"06\", 0, 1200, \"eco\"]], \"setpoint\": 120.0} ≠ esperado {\"status\": \"BadOutOfRange\", \"transacoes\": [], \"setpoint\": 55.0}"
+   ]
+  },
+  "D39 três ciclos viram um": {
+   "regras_esperadas": [
+    "T.T03"
+   ],
+   "achadas": [
+    "S1.unica",
+    "T.T03",
+    "T.T19"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "obtido {\"status\": [[\"20:00:00\", 78.4, \"Good\", \"20:00:00\", \"20:00:00\"], [\"20:00:01\", 78.4, \"BadCommunicationError\", \"20:00:01\", \"20:00:00\"], [\"20:00:02\", 78.4, \"BadCommunicationError\", \"20:00:02\", \"20:00:00\"], [\"20:00:03\""
+   ]
+  },
+  "D40 publisher com fila de todas as amostras": {
+   "regras_esperadas": [
+    "T.T13"
+   ],
+   "achadas": [
+    "S1.unica",
+    "T.T13"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "obtido {\"entregues_durante\": 0, \"desatualizado_em\": \"20:01:31\", \"republicadas\": [[\"fabrica/linha1/tanque101/estado\", \"2026-11-10T20:01:10Z\", 1], [\"fabrica/linha1/tanque101/estado\", \"2026-11-10T20:01:20Z\", 1], [\"fabrica/l"
+   ]
+  },
+  "D41 duplicata identificada pela idade da medição (valueTs)": {
+   "regras_esperadas": [
+    "T.T03"
+   ],
+   "achadas": [
+    "S4.contrato",
+    "T.T03",
+    "T.T19"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "obtido {\"status\": [[\"20:00:00\", 78.4, \"Good\", \"20:00:00\", \"20:00:00\"], [\"20:00:01\", 78.4, \"UncertainNoCommunicationLastUsableValue\", \"20:00:01\", \"20:00:00\"], [\"20:00:02\", 78.4, \"UncertainNoCommunicationLastUsableValue\", "
+   ]
+  },
+  "D42 chave da duplicata com instante (ts)": {
+   "regras_esperadas": [
+    "S4.contrato"
+   ],
+   "achadas": [
+    "S4.contrato"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "hmi-linha1: chave da duplicata com instante (ts); instante mede idade, não identifica a publicação",
+    "historiador: chave da duplicata com instante (ts); instante mede idade, não identifica a publicação",
+    "alarme-t101: chave da duplicata com instante (ts); instante mede idade, não identifica a publicação"
+   ]
+  },
+  "D43 Requisições!F2 devolve sempre exceção 03": {
+   "regras_esperadas": [
+    "X.excel"
+   ],
+   "achadas": [
+    "X.excel"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "modbus/mapa_modbus.xlsx Requisições!F2: Excel 'exceção 03', cálculo independente 'dados'",
+    "modbus/mapa_modbus.xlsx Requisições!G2: Excel 'NÃO', cálculo independente 'sim'"
+   ]
+  },
+  "D44 Conversão!L2 devolve sempre 12345": {
+   "regras_esperadas": [
+    "X.excel"
+   ],
+   "achadas": [
+    "X.excel"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "modbus/mapa_modbus.xlsx Conversão!L2: Excel 12345.0, cálculo independente 0.0",
+    "modbus/mapa_modbus.xlsx Conversão!P2: Excel 'UncertainEngineeringUnitsExceeded', cálculo independente 'Good'",
+    "modbus/mapa_modbus.xlsx Conversão!S2: Excel 'NÃO', cálculo independente 'sim'"
+   ]
+  },
+  "D45 planilha alterada depois do cálculo do Excel": {
+   "regras_esperadas": [
+    "X.hash"
+   ],
+   "achadas": [
+    "X.hash"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "modbus/mapa_modbus.xlsx: o cálculo do Excel é de outra versão do arquivo (SHA-256 30690bf7e556…, entregue 2b3de4636c3e…)"
+   ]
+  },
+  "D46 Conversão!L2 trocada pelo seu resultado (0) e recalculada": {
+   "regras_esperadas": [
+    "S1.formulas",
+    "X.excel"
+   ],
+   "achadas": [
+    "S1.formulas",
+    "X.excel"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "modbus/mapa_modbus.xlsx Conversão: sem fórmula onde é prevista: ['L2']",
+    "modbus/mapa_modbus.xlsx: células com fórmula prevista sem valor calculado pelo Excel: ['Conversão!L2']"
+   ]
+  },
+  "D47 linha de requisição apagada": {
+   "regras_esperadas": [
+    "S1.formulas"
+   ],
+   "achadas": [
+    "S1.formulas"
+   ],
+   "detectado_pela_regra": true,
+   "mensagens": [
+    "modbus/mapa_modbus.xlsx Requisições: sem fórmula onde é prevista: ['F17', 'G17']"
+   ]
+  }
+ },
+ "problemas": [],
+ "sha256": {
+  "modbus/mapa_modbus.xlsx": "30690bf7e556609701aef07a820e705d66825d94d95a825057fe939eb03d68b0",
+  "mqtt/mqtt.drawio": "08e0b0eef1faa6cef5c5b16e7e20dc73d7a0e915554d7115863f703b57609718",
+  "mqtt/roteamento.xlsx": "c8382d9742026c1e0502f437be6bc52267f3d7b008ab0380a50d28e60a01ea20",
+  "opcua/tags_opcua.csv": "8322424afabe37635f47a58596bbb10d2a7810b66c2666b563a076c8090464cd",
+  "planilha/TP10-integracao-T101.xlsx": "2f8baa85973c57e4ee9f3f5a1994b5cab2d23fc00cfe02420d8467eb053e785b",
+  "testes/casos_teste.csv": "081cd561a025123f5aed59c74fa43c804f81c224e359755f9e70f6cb8e2c1f7f"
+ }
+}
