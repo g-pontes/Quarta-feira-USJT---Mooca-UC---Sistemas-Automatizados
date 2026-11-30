@@ -1,0 +1,8 @@
+classe,criterio,status,evidencia,responsavel,prazo
+segurança,E0 e G1 têm prioridade; perda de SAFE desliga as saídas na mesma varredura; reset não reinicia,aprovado,T03; T05b; T13a; invariantes INV-3 e INV-8,equipe,—
+E/S,todos os pontos correspondem a io.csv e ao programa (mesmas tags),aprovado,dossie.py (40/40 tags),equipe,—
+função,ciclo nominal e modos aprovados,aprovado,T01; T02; T07; T08,equipe,—
+falha,timeouts; falha de sensor e perda da HMI têm resposta definida,aprovado,T04; T09; T10; T06,equipe,—
+documentação,as built; backup; versões e testes completos,aprovado,README.md; backup_manifest.md; testes.csv,equipe,—
+documentação,link público do programa no PLC Simulator Online,aprovado,ladder/programa_e_link.md (conferido sem sessão),Marcelo,—
+pendência menor,máquina real: validar a convenção elétrica de B2 e o tipo de válvula (centro fechado) no esquema,pendente (condicional),premissas P1 e P5 do README,equipe,no SAT

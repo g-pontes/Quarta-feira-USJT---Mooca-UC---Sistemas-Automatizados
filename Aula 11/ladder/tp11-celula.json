@@ -1,0 +1,3654 @@
+{
+  "branches": {
+    "br_a4": {
+      "rungs": [
+        "br_a4_0",
+        "br_a4_1"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_f1": {
+      "rungs": [
+        "br_f1_0",
+        "br_f1_1",
+        "br_f1_2",
+        "br_f1_3"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_p2": {
+      "rungs": [
+        "br_p2_0",
+        "br_p2_1"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_p3": {
+      "rungs": [
+        "br_p3_0",
+        "br_p3_1"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_o1": {
+      "rungs": [
+        "br_o1_0",
+        "br_o1_1"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_o2": {
+      "rungs": [
+        "br_o2_0",
+        "br_o2_1"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_o3": {
+      "rungs": [
+        "br_o3_0",
+        "br_o3_1"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_c3": {
+      "rungs": [
+        "br_c3_0",
+        "br_c3_1"
+      ],
+      "input": false,
+      "out": false
+    }
+  },
+  "elements": {
+    "s1_e0": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-E0_OK"
+          }
+        ]
+      }
+    },
+    "s1_g1": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-G1_OK"
+          }
+        ]
+      }
+    },
+    "s1_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-SAFE"
+          }
+        ]
+      }
+    },
+    "s2_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "OSP",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_RESET"
+          }
+        ]
+      }
+    },
+    "s2_ok": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_OK"
+          }
+        ]
+      }
+    },
+    "s2_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RST_OK"
+          }
+        ]
+      }
+    },
+    "a1_s": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-SAFE"
+          }
+        ]
+      }
+    },
+    "a1_set": {
+      "configured": true,
+      "out": false,
+      "type": "OTL",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_SAFE"
+          }
+        ]
+      }
+    },
+    "a2_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RST_OK"
+          }
+        ]
+      }
+    },
+    "a2_s": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-SAFE"
+          }
+        ]
+      }
+    },
+    "a2_rst": {
+      "configured": true,
+      "out": false,
+      "type": "OTU",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_SAFE"
+          }
+        ]
+      }
+    },
+    "a3_b2": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B2"
+          }
+        ]
+      }
+    },
+    "a3_b3": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B3"
+          }
+        ]
+      }
+    },
+    "a3_set": {
+      "configured": true,
+      "out": false,
+      "type": "OTL",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_SENSOR"
+          }
+        ]
+      }
+    },
+    "a4_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RST_OK"
+          }
+        ]
+      }
+    },
+    "a4_b2": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B2"
+          }
+        ]
+      }
+    },
+    "a4_b3": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B3"
+          }
+        ]
+      }
+    },
+    "a4_rst": {
+      "configured": true,
+      "out": false,
+      "type": "OTU",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_SENSOR"
+          }
+        ]
+      }
+    },
+    "t1_e": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_A"
+          }
+        ]
+      }
+    },
+    "t1_b3": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B3"
+          }
+        ]
+      }
+    },
+    "t1_t": {
+      "configured": true,
+      "type": "TON",
+      "out": false,
+      "parameters": {
+        "inOut": [
+          {
+            "type": [
+              "Timer"
+            ],
+            "uuid": "v-TON_A"
+          }
+        ]
+      }
+    },
+    "t2_e": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_R"
+          }
+        ]
+      }
+    },
+    "t2_b2": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B2"
+          }
+        ]
+      }
+    },
+    "t2_t": {
+      "configured": true,
+      "type": "TON",
+      "out": false,
+      "parameters": {
+        "inOut": [
+          {
+            "type": [
+              "Timer"
+            ],
+            "uuid": "v-TON_R"
+          }
+        ]
+      }
+    },
+    "a5_q": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-TON_A-Q"
+          }
+        ]
+      }
+    },
+    "a5_set": {
+      "configured": true,
+      "out": false,
+      "type": "OTL",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_A_TIMEOUT"
+          }
+        ]
+      }
+    },
+    "a6_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RST_OK"
+          }
+        ]
+      }
+    },
+    "a6_e": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_A"
+          }
+        ]
+      }
+    },
+    "a6_rst": {
+      "configured": true,
+      "out": false,
+      "type": "OTU",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_A_TIMEOUT"
+          }
+        ]
+      }
+    },
+    "a7_q": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-TON_R-Q"
+          }
+        ]
+      }
+    },
+    "a7_set": {
+      "configured": true,
+      "out": false,
+      "type": "OTL",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_R_TIMEOUT"
+          }
+        ]
+      }
+    },
+    "a8_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RST_OK"
+          }
+        ]
+      }
+    },
+    "a8_e": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_R"
+          }
+        ]
+      }
+    },
+    "a8_rst": {
+      "configured": true,
+      "out": false,
+      "type": "OTU",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_R_TIMEOUT"
+          }
+        ]
+      }
+    },
+    "f1_a": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_SAFE"
+          }
+        ]
+      }
+    },
+    "f1_b": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_SENSOR"
+          }
+        ]
+      }
+    },
+    "f1_c": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_A_TIMEOUT"
+          }
+        ]
+      }
+    },
+    "f1_d": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_R_TIMEOUT"
+          }
+        ]
+      }
+    },
+    "f1_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-FAULT"
+          }
+        ]
+      }
+    },
+    "p1_st": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "OSP",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-START"
+          }
+        ]
+      }
+    },
+    "p1_in": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-INIT"
+          }
+        ]
+      }
+    },
+    "p1_rs": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RST_OK"
+          }
+        ]
+      }
+    },
+    "p1_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-START_P"
+          }
+        ]
+      }
+    },
+    "p2_sp": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-START_P"
+          }
+        ]
+      }
+    },
+    "p2_b2": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B2"
+          }
+        ]
+      }
+    },
+    "p2_b3": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B3"
+          }
+        ]
+      }
+    },
+    "p2_s": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-SAFE"
+          }
+        ]
+      }
+    },
+    "p2_f": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-FAULT"
+          }
+        ]
+      }
+    },
+    "p2_stp": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STOP_OK"
+          }
+        ]
+      }
+    },
+    "p2_au": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_AUTO"
+          }
+        ]
+      }
+    },
+    "p2_run": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RUN"
+          }
+        ]
+      }
+    },
+    "p2_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RUN"
+          }
+        ]
+      }
+    },
+    "p3_au": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_AUTO"
+          }
+        ]
+      }
+    },
+    "p3_stp": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STOP_OK"
+          }
+        ]
+      }
+    },
+    "p3_hmi": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_OK"
+          }
+        ]
+      }
+    },
+    "p3_s": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-SAFE"
+          }
+        ]
+      }
+    },
+    "p3_f": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-FAULT"
+          }
+        ]
+      }
+    },
+    "p3_j1": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_JOG_M1"
+          }
+        ]
+      }
+    },
+    "p3_j2": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_JOG_AV"
+          }
+        ]
+      }
+    },
+    "p3_j3": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_JOG_RET"
+          }
+        ]
+      }
+    },
+    "p3_arm": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-MAN_ARM"
+          }
+        ]
+      }
+    },
+    "p3_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-MAN_ARM"
+          }
+        ]
+      }
+    },
+    "tr01_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RUN"
+          }
+        ]
+      }
+    },
+    "tr01_t": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_T"
+          }
+        ]
+      }
+    },
+    "tr01_a": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_A"
+          }
+        ]
+      }
+    },
+    "tr01_rr": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_R"
+          }
+        ]
+      }
+    },
+    "tr01_b2": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B2"
+          }
+        ]
+      }
+    },
+    "tr01_b3": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B3"
+          }
+        ]
+      }
+    },
+    "tr01_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-TR01"
+          }
+        ]
+      }
+    },
+    "tr12_e": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_T"
+          }
+        ]
+      }
+    },
+    "tr12_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RUN"
+          }
+        ]
+      }
+    },
+    "tr12_b1": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B1"
+          }
+        ]
+      }
+    },
+    "tr12_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-TR12"
+          }
+        ]
+      }
+    },
+    "tr23_e": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_A"
+          }
+        ]
+      }
+    },
+    "tr23_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RUN"
+          }
+        ]
+      }
+    },
+    "tr23_b3": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B3"
+          }
+        ]
+      }
+    },
+    "tr23_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-TR23"
+          }
+        ]
+      }
+    },
+    "tr31_e": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_R"
+          }
+        ]
+      }
+    },
+    "tr31_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RUN"
+          }
+        ]
+      }
+    },
+    "tr31_b2": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B2"
+          }
+        ]
+      }
+    },
+    "tr31_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-TR31"
+          }
+        ]
+      }
+    },
+    "d01_tr": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-TR01"
+          }
+        ]
+      }
+    },
+    "d01_set": {
+      "configured": true,
+      "out": false,
+      "type": "OTL",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_T"
+          }
+        ]
+      }
+    },
+    "d12_tr": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-TR12"
+          }
+        ]
+      }
+    },
+    "d12_rst": {
+      "configured": true,
+      "out": false,
+      "type": "OTU",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_T"
+          }
+        ]
+      }
+    },
+    "d12_set": {
+      "configured": true,
+      "out": false,
+      "type": "OTL",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_A"
+          }
+        ]
+      }
+    },
+    "d23_tr": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-TR23"
+          }
+        ]
+      }
+    },
+    "d23_rst": {
+      "configured": true,
+      "out": false,
+      "type": "OTU",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_A"
+          }
+        ]
+      }
+    },
+    "d23_set": {
+      "configured": true,
+      "out": false,
+      "type": "OTL",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_R"
+          }
+        ]
+      }
+    },
+    "d31_tr": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-TR31"
+          }
+        ]
+      }
+    },
+    "d31_rst": {
+      "configured": true,
+      "out": false,
+      "type": "OTU",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_R"
+          }
+        ]
+      }
+    },
+    "d31_set": {
+      "configured": true,
+      "out": false,
+      "type": "OTL",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_T"
+          }
+        ]
+      }
+    },
+    "d00_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RUN"
+          }
+        ]
+      }
+    },
+    "d00_t": {
+      "configured": true,
+      "out": false,
+      "type": "OTU",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_T"
+          }
+        ]
+      }
+    },
+    "d00_a": {
+      "configured": true,
+      "out": false,
+      "type": "OTU",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_A"
+          }
+        ]
+      }
+    },
+    "d00_rr": {
+      "configured": true,
+      "out": false,
+      "type": "OTU",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_R"
+          }
+        ]
+      }
+    },
+    "o1_s": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-SAFE"
+          }
+        ]
+      }
+    },
+    "o1_f": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-FAULT"
+          }
+        ]
+      }
+    },
+    "o1_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RUN"
+          }
+        ]
+      }
+    },
+    "o1_e": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_T"
+          }
+        ]
+      }
+    },
+    "o1m_b2": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B2"
+          }
+        ]
+      }
+    },
+    "o1m_b3": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B3"
+          }
+        ]
+      }
+    },
+    "o1m_arm": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-MAN_ARM"
+          }
+        ]
+      }
+    },
+    "o1m_stp": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STOP_OK"
+          }
+        ]
+      }
+    },
+    "o1m_hmi": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_OK"
+          }
+        ]
+      }
+    },
+    "o1m_j": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_JOG_M1"
+          }
+        ]
+      }
+    },
+    "o1_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-M1"
+          }
+        ]
+      }
+    },
+    "o2_s": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-SAFE"
+          }
+        ]
+      }
+    },
+    "o2_f": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-FAULT"
+          }
+        ]
+      }
+    },
+    "o2_b3": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B3"
+          }
+        ]
+      }
+    },
+    "o2_y2": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-Y2"
+          }
+        ]
+      }
+    },
+    "o2m_jr": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_JOG_RET"
+          }
+        ]
+      }
+    },
+    "o2m_arm": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-MAN_ARM"
+          }
+        ]
+      }
+    },
+    "o2m_stp": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STOP_OK"
+          }
+        ]
+      }
+    },
+    "o2m_hmi": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_OK"
+          }
+        ]
+      }
+    },
+    "o2m_j": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_JOG_AV"
+          }
+        ]
+      }
+    },
+    "o2_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RUN"
+          }
+        ]
+      }
+    },
+    "o2_e": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_A"
+          }
+        ]
+      }
+    },
+    "o2_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-Y1"
+          }
+        ]
+      }
+    },
+    "o3_s": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-SAFE"
+          }
+        ]
+      }
+    },
+    "o3_f": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-FAULT"
+          }
+        ]
+      }
+    },
+    "o3_b2": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-B2"
+          }
+        ]
+      }
+    },
+    "o3_y1": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-Y1"
+          }
+        ]
+      }
+    },
+    "o3m_ja": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_JOG_AV"
+          }
+        ]
+      }
+    },
+    "o3m_arm": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-MAN_ARM"
+          }
+        ]
+      }
+    },
+    "o3m_stp": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STOP_OK"
+          }
+        ]
+      }
+    },
+    "o3m_hmi": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_OK"
+          }
+        ]
+      }
+    },
+    "o3m_j": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_JOG_RET"
+          }
+        ]
+      }
+    },
+    "o3_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-RUN"
+          }
+        ]
+      }
+    },
+    "o3_e": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_R"
+          }
+        ]
+      }
+    },
+    "o3_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-Y2"
+          }
+        ]
+      }
+    },
+    "c1_h": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-HMI_OK"
+          }
+        ]
+      }
+    },
+    "c1_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_COM"
+          }
+        ]
+      }
+    },
+    "c2_tr": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-TR31"
+          }
+        ]
+      }
+    },
+    "c2_c": {
+      "configured": true,
+      "prevCU": false,
+      "prevCD": false,
+      "memInput": false,
+      "out": false,
+      "type": "CTU",
+      "parameters": {
+        "inOut": [
+          {
+            "type": [
+              "Counter"
+            ],
+            "uuid": "v-C_PROD"
+          }
+        ]
+      }
+    },
+    "c3_a": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_A_TIMEOUT"
+          }
+        ]
+      }
+    },
+    "c3_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIC",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-ALM_R_TIMEOUT"
+          }
+        ]
+      }
+    },
+    "c3_c": {
+      "configured": true,
+      "prevCU": false,
+      "prevCD": false,
+      "memInput": false,
+      "out": false,
+      "type": "CTU",
+      "parameters": {
+        "inOut": [
+          {
+            "type": [
+              "Counter"
+            ],
+            "uuid": "v-C_TIMEOUT"
+          }
+        ]
+      }
+    },
+    "x0_t": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_T"
+          }
+        ]
+      }
+    },
+    "x0_a": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_A"
+          }
+        ]
+      }
+    },
+    "x0_r": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_R"
+          }
+        ]
+      }
+    },
+    "x0_f": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-FAULT"
+          }
+        ]
+      }
+    },
+    "x0_o": {
+      "configured": true,
+      "out": false,
+      "type": "OTE",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-STEP_0"
+          }
+        ]
+      }
+    },
+    "in_i": {
+      "configured": true,
+      "memInput": false,
+      "out": false,
+      "type": "XIO",
+      "parameters": {
+        "input": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-INIT"
+          }
+        ]
+      }
+    },
+    "in_s": {
+      "configured": true,
+      "out": false,
+      "type": "OTL",
+      "parameters": {
+        "output": [
+          {
+            "type": [
+              "Bool"
+            ],
+            "uuid": "v-INIT"
+          }
+        ]
+      }
+    }
+  },
+  "runglist": [
+    "s1",
+    "s2",
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "t1",
+    "t2",
+    "a5",
+    "a6",
+    "a7",
+    "a8",
+    "f1",
+    "p1",
+    "p2",
+    "p3",
+    "tr01",
+    "tr12",
+    "tr23",
+    "tr31",
+    "d01",
+    "d12",
+    "d23",
+    "d31",
+    "d00",
+    "o1",
+    "o2",
+    "o3",
+    "c1",
+    "c2",
+    "c3",
+    "x0",
+    "in"
+  ],
+  "rungs": {
+    "s1": {
+      "comment": "S1 — R01: permissivo físico SAFE = E0_OK · G1_OK (contatos NF: 1 = normal; cabo rompido = 0).",
+      "elements": [
+        "s1_e0",
+        "s1_g1",
+        "s1_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "s2": {
+      "comment": "S2 — R06: reset deliberado: RST_OK = ↑HMI_RESET · HMI_OK (um pulso por reconhecimento; reset mantido não apaga a falha depois que a causa some).",
+      "elements": [
+        "s2_r",
+        "s2_ok",
+        "s2_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "a1": {
+      "comment": "A1 — R05: perda de SAFE (E0 ou G1) memoriza ALM_SAFE.",
+      "elements": [
+        "a1_s",
+        "a1_set"
+      ],
+      "input": false,
+      "out": false
+    },
+    "a2": {
+      "comment": "A2 — R06: ALM_SAFE só apaga com reset e SAFE de volta.",
+      "elements": [
+        "a2_r",
+        "a2_s",
+        "a2_rst"
+      ],
+      "input": false,
+      "out": false
+    },
+    "a3": {
+      "comment": "A3 — R05: falha de sensor (B2 e B3 juntos, fisicamente impossível) memoriza ALM_SENSOR.",
+      "elements": [
+        "a3_b2",
+        "a3_b3",
+        "a3_set"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_a4_0": {
+      "comment": "",
+      "elements": [
+        "a4_b2"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_a4_1": {
+      "comment": "",
+      "elements": [
+        "a4_b3"
+      ],
+      "input": false,
+      "out": false
+    },
+    "a4": {
+      "comment": "A4 — R06: ALM_SENSOR apaga com reset quando B2 e B3 deixam de estar juntos.",
+      "elements": [
+        "a4_r",
+        "br_a4",
+        "a4_rst"
+      ],
+      "input": false,
+      "out": false
+    },
+    "t1": {
+      "comment": "T1 — R05: TON_A (3 s) conta o avanço sem B3 (etapa do início da varredura).",
+      "elements": [
+        "t1_e",
+        "t1_b3",
+        "t1_t"
+      ],
+      "input": false,
+      "out": false
+    },
+    "t2": {
+      "comment": "T2 — R05: TON_R (3 s) conta o retorno sem B2.",
+      "elements": [
+        "t2_e",
+        "t2_b2",
+        "t2_t"
+      ],
+      "input": false,
+      "out": false
+    },
+    "a5": {
+      "comment": "A5 — R05: timeout de avanço memoriza ALM_A_TIMEOUT.",
+      "elements": [
+        "a5_q",
+        "a5_set"
+      ],
+      "input": false,
+      "out": false
+    },
+    "a6": {
+      "comment": "A6 — R06: ALM_A_TIMEOUT apaga com reset fora da etapa de avanço.",
+      "elements": [
+        "a6_r",
+        "a6_e",
+        "a6_rst"
+      ],
+      "input": false,
+      "out": false
+    },
+    "a7": {
+      "comment": "A7 — R05: timeout de retorno memoriza ALM_R_TIMEOUT.",
+      "elements": [
+        "a7_q",
+        "a7_set"
+      ],
+      "input": false,
+      "out": false
+    },
+    "a8": {
+      "comment": "A8 — R06: ALM_R_TIMEOUT apaga com reset fora da etapa de retorno.",
+      "elements": [
+        "a8_r",
+        "a8_e",
+        "a8_rst"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_f1_0": {
+      "comment": "",
+      "elements": [
+        "f1_a"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_f1_1": {
+      "comment": "",
+      "elements": [
+        "f1_b"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_f1_2": {
+      "comment": "",
+      "elements": [
+        "f1_c"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_f1_3": {
+      "comment": "",
+      "elements": [
+        "f1_d"
+      ],
+      "input": false,
+      "out": false
+    },
+    "f1": {
+      "comment": "F1 — R05: FAULT (etapa X4) = alarmes de falha memorizados (ALM_SAFE, ALM_SENSOR, ALM_A_TIMEOUT, ALM_R_TIMEOUT); ALM_COM não ativa FAULT.",
+      "elements": [
+        "br_f1",
+        "f1_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "p1": {
+      "comment": "P1 — R06/P9/P10: START_P = ↑START · INIT · ¬RST_OK (borda; não vale na 1ª varredura nem na do reset).",
+      "elements": [
+        "p1_st",
+        "p1_in",
+        "p1_rs",
+        "p1_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_p2_0": {
+      "comment": "",
+      "elements": [
+        "p2_sp",
+        "p2_b2",
+        "p2_b3"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_p2_1": {
+      "comment": "",
+      "elements": [
+        "p2_run"
+      ],
+      "input": false,
+      "out": false
+    },
+    "p2": {
+      "comment": "P2 — R01/R06/P6: RUN = SAFE · ¬FAULT · STOP_OK · HMI_AUTO · (START_P · B2 · ¬B3 + RUN); o cilindro recuado é exigido só na partida.",
+      "elements": [
+        "p2_s",
+        "p2_f",
+        "p2_stp",
+        "p2_au",
+        "br_p2",
+        "p2_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_p3_0": {
+      "comment": "",
+      "elements": [
+        "p3_j1",
+        "p3_j2",
+        "p3_j3"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_p3_1": {
+      "comment": "",
+      "elements": [
+        "p3_arm"
+      ],
+      "input": false,
+      "out": false
+    },
+    "p3": {
+      "comment": "P3 — R04/P8: manual armado (selo) só com os comandos soltos: MAN_ARM = ¬HMI_AUTO · STOP_OK · HMI_OK · SAFE · ¬FAULT · (nenhum JOG + MAN_ARM). STOP, perda da HMI ou de SAFE, falha ou parada da simulação desarmam.",
+      "elements": [
+        "p3_au",
+        "p3_stp",
+        "p3_hmi",
+        "p3_s",
+        "p3_f",
+        "br_p3",
+        "p3_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "tr01": {
+      "comment": "TR01 — X0→X1: RUN · nenhuma etapa · B2 · ¬B3.",
+      "elements": [
+        "tr01_r",
+        "tr01_t",
+        "tr01_a",
+        "tr01_rr",
+        "tr01_b2",
+        "tr01_b3",
+        "tr01_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "tr12": {
+      "comment": "TR12 — R02: X1→X2: STEP_T · RUN · B1.",
+      "elements": [
+        "tr12_e",
+        "tr12_r",
+        "tr12_b1",
+        "tr12_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "tr23": {
+      "comment": "TR23 — R03: X2→X3: STEP_A · RUN · B3.",
+      "elements": [
+        "tr23_e",
+        "tr23_r",
+        "tr23_b3",
+        "tr23_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "tr31": {
+      "comment": "TR31 — R03: X3→X1: STEP_R · RUN · B2 (peça separada).",
+      "elements": [
+        "tr31_e",
+        "tr31_r",
+        "tr31_b2",
+        "tr31_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "d01": {
+      "comment": "D01 — TR01: ativa X1 (transporte).",
+      "elements": [
+        "d01_tr",
+        "d01_set"
+      ],
+      "input": false,
+      "out": false
+    },
+    "d12": {
+      "comment": "D12 — TR12: desativa STEP_T e ativa STEP_A.",
+      "elements": [
+        "d12_tr",
+        "d12_rst",
+        "d12_set"
+      ],
+      "input": false,
+      "out": false
+    },
+    "d23": {
+      "comment": "D23 — TR23: desativa STEP_A e ativa STEP_R.",
+      "elements": [
+        "d23_tr",
+        "d23_rst",
+        "d23_set"
+      ],
+      "input": false,
+      "out": false
+    },
+    "d31": {
+      "comment": "D31 — TR31: desativa STEP_R e ativa STEP_T.",
+      "elements": [
+        "d31_tr",
+        "d31_rst",
+        "d31_set"
+      ],
+      "input": false,
+      "out": false
+    },
+    "d00": {
+      "comment": "D00 — P6/R05: sem RUN (STOP, manual, falha) todas as etapas são desativadas (X0).",
+      "elements": [
+        "d00_r",
+        "d00_t",
+        "d00_a",
+        "d00_rr"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_o1_0": {
+      "comment": "",
+      "elements": [
+        "o1_r",
+        "o1_e"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_o1_1": {
+      "comment": "",
+      "elements": [
+        "o1m_arm",
+        "o1m_stp",
+        "o1m_hmi",
+        "o1m_j",
+        "o1m_b2",
+        "o1m_b3"
+      ],
+      "input": false,
+      "out": false
+    },
+    "o1": {
+      "comment": "O1 — R01/R02/R04: M1 = SAFE · ¬FAULT · (RUN · STEP_T + manual: MAN_ARM · STOP_OK · HMI_OK · JOG_M1 · B2 · ¬B3).",
+      "elements": [
+        "o1_s",
+        "o1_f",
+        "br_o1",
+        "o1_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_o2_0": {
+      "comment": "",
+      "elements": [
+        "o2_r",
+        "o2_e"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_o2_1": {
+      "comment": "",
+      "elements": [
+        "o2m_arm",
+        "o2m_stp",
+        "o2m_hmi",
+        "o2m_j",
+        "o2m_jr"
+      ],
+      "input": false,
+      "out": false
+    },
+    "o2": {
+      "comment": "O2 — R02/R04: Y1 = SAFE · ¬FAULT · ¬B3 · ¬Y2 · (RUN · STEP_A + manual: … · JOG_AV · ¬JOG_RET).",
+      "elements": [
+        "o2_s",
+        "o2_f",
+        "o2_b3",
+        "o2_y2",
+        "br_o2",
+        "o2_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_o3_0": {
+      "comment": "",
+      "elements": [
+        "o3_r",
+        "o3_e"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_o3_1": {
+      "comment": "",
+      "elements": [
+        "o3m_arm",
+        "o3m_stp",
+        "o3m_hmi",
+        "o3m_j",
+        "o3m_ja"
+      ],
+      "input": false,
+      "out": false
+    },
+    "o3": {
+      "comment": "O3 — R03/R04: Y2 = SAFE · ¬FAULT · ¬B2 · ¬Y1 · (RUN · STEP_R + manual: … · JOG_RET · ¬JOG_AV).",
+      "elements": [
+        "o3_s",
+        "o3_f",
+        "o3_b2",
+        "o3_y1",
+        "br_o3",
+        "o3_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "c1": {
+      "comment": "C1 — P8: ALM_COM = ¬HMI_OK (perda da HMI; o controle local continua).",
+      "elements": [
+        "c1_h",
+        "c1_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "c2": {
+      "comment": "C2 — produção: C_PROD conta cada peça separada (TR31).",
+      "elements": [
+        "c2_tr",
+        "c2_c"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_c3_0": {
+      "comment": "",
+      "elements": [
+        "c3_a"
+      ],
+      "input": false,
+      "out": false
+    },
+    "br_c3_1": {
+      "comment": "",
+      "elements": [
+        "c3_r"
+      ],
+      "input": false,
+      "out": false
+    },
+    "c3": {
+      "comment": "C3 — manutenção: C_TIMEOUT conta os timeouts (borda de ALM_A_TIMEOUT + ALM_R_TIMEOUT).",
+      "elements": [
+        "br_c3",
+        "c3_c"
+      ],
+      "input": false,
+      "out": false
+    },
+    "x0": {
+      "comment": "X0 — STEP_0 = nenhuma etapa ativa e sem falha (X0 e X4 exclusivas na indicação da HMI).",
+      "elements": [
+        "x0_t",
+        "x0_a",
+        "x0_r",
+        "x0_f",
+        "x0_o"
+      ],
+      "input": false,
+      "out": false
+    },
+    "in": {
+      "comment": "IN — P10: INIT vale 1 a partir da 2ª varredura (último rung).",
+      "elements": [
+        "in_i",
+        "in_s"
+      ],
+      "input": false,
+      "out": false
+    }
+  },
+  "variables": {
+    "v-E0_OK": {
+      "name": "E0_OK",
+      "parrent": "",
+      "type": "Bool",
+      "value": true,
+      "usedBy": [
+        "s1_e0"
+      ],
+      "subVars": {}
+    },
+    "v-G1_OK": {
+      "name": "G1_OK",
+      "parrent": "",
+      "type": "Bool",
+      "value": true,
+      "usedBy": [
+        "s1_g1"
+      ],
+      "subVars": {}
+    },
+    "v-B1": {
+      "name": "B1",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "tr12_b1"
+      ],
+      "subVars": {}
+    },
+    "v-B2": {
+      "name": "B2",
+      "parrent": "",
+      "type": "Bool",
+      "value": true,
+      "usedBy": [
+        "a3_b2",
+        "a4_b2",
+        "t2_b2",
+        "p2_b2",
+        "tr01_b2",
+        "tr31_b2",
+        "o1m_b2",
+        "o3_b2"
+      ],
+      "subVars": {}
+    },
+    "v-B3": {
+      "name": "B3",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "a3_b3",
+        "a4_b3",
+        "t1_b3",
+        "p2_b3",
+        "tr01_b3",
+        "tr23_b3",
+        "o1m_b3",
+        "o2_b3"
+      ],
+      "subVars": {}
+    },
+    "v-STOP_OK": {
+      "name": "STOP_OK",
+      "parrent": "",
+      "type": "Bool",
+      "value": true,
+      "usedBy": [
+        "p2_stp",
+        "p3_stp",
+        "o1m_stp",
+        "o2m_stp",
+        "o3m_stp"
+      ],
+      "subVars": {}
+    },
+    "v-START": {
+      "name": "START",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "p1_st"
+      ],
+      "subVars": {}
+    },
+    "v-HMI_OK": {
+      "name": "HMI_OK",
+      "parrent": "",
+      "type": "Bool",
+      "value": true,
+      "usedBy": [
+        "s2_ok",
+        "p3_hmi",
+        "o1m_hmi",
+        "o2m_hmi",
+        "o3m_hmi",
+        "c1_h"
+      ],
+      "subVars": {}
+    },
+    "v-HMI_AUTO": {
+      "name": "HMI_AUTO",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "p2_au",
+        "p3_au"
+      ],
+      "subVars": {}
+    },
+    "v-HMI_RESET": {
+      "name": "HMI_RESET",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "s2_r"
+      ],
+      "subVars": {}
+    },
+    "v-HMI_JOG_M1": {
+      "name": "HMI_JOG_M1",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "p3_j1",
+        "o1m_j"
+      ],
+      "subVars": {}
+    },
+    "v-HMI_JOG_AV": {
+      "name": "HMI_JOG_AV",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "p3_j2",
+        "o2m_j",
+        "o3m_ja"
+      ],
+      "subVars": {}
+    },
+    "v-HMI_JOG_RET": {
+      "name": "HMI_JOG_RET",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "p3_j3",
+        "o2m_jr",
+        "o3m_j"
+      ],
+      "subVars": {}
+    },
+    "v-M1": {
+      "name": "M1",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "o1_o"
+      ],
+      "subVars": {}
+    },
+    "v-Y1": {
+      "name": "Y1",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "o2_o",
+        "o3_y1"
+      ],
+      "subVars": {}
+    },
+    "v-Y2": {
+      "name": "Y2",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "o2_y2",
+        "o3_o"
+      ],
+      "subVars": {}
+    },
+    "v-STEP_T": {
+      "name": "STEP_T",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "tr01_t",
+        "tr12_e",
+        "d01_set",
+        "d12_rst",
+        "d31_set",
+        "d00_t",
+        "o1_e",
+        "x0_t"
+      ],
+      "subVars": {}
+    },
+    "v-STEP_A": {
+      "name": "STEP_A",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "t1_e",
+        "a6_e",
+        "tr01_a",
+        "tr23_e",
+        "d12_set",
+        "d23_rst",
+        "d00_a",
+        "o2_e",
+        "x0_a"
+      ],
+      "subVars": {}
+    },
+    "v-STEP_R": {
+      "name": "STEP_R",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "t2_e",
+        "a8_e",
+        "tr01_rr",
+        "tr31_e",
+        "d23_set",
+        "d31_rst",
+        "d00_rr",
+        "o3_e",
+        "x0_r"
+      ],
+      "subVars": {}
+    },
+    "v-SAFE": {
+      "name": "SAFE",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "s1_o",
+        "a1_s",
+        "a2_s",
+        "p2_s",
+        "p3_s",
+        "o1_s",
+        "o2_s",
+        "o3_s"
+      ],
+      "subVars": {}
+    },
+    "v-RST_OK": {
+      "name": "RST_OK",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "s2_o",
+        "a2_r",
+        "a4_r",
+        "a6_r",
+        "a8_r",
+        "p1_rs"
+      ],
+      "subVars": {}
+    },
+    "v-FAULT": {
+      "name": "FAULT",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "f1_o",
+        "p2_f",
+        "p3_f",
+        "o1_f",
+        "o2_f",
+        "o3_f",
+        "x0_f"
+      ],
+      "subVars": {}
+    },
+    "v-START_P": {
+      "name": "START_P",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "p1_o",
+        "p2_sp"
+      ],
+      "subVars": {}
+    },
+    "v-RUN": {
+      "name": "RUN",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "p2_run",
+        "p2_o",
+        "tr01_r",
+        "tr12_r",
+        "tr23_r",
+        "tr31_r",
+        "d00_r",
+        "o1_r",
+        "o2_r",
+        "o3_r"
+      ],
+      "subVars": {}
+    },
+    "v-MAN_ARM": {
+      "name": "MAN_ARM",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "p3_arm",
+        "p3_o",
+        "o1m_arm",
+        "o2m_arm",
+        "o3m_arm"
+      ],
+      "subVars": {}
+    },
+    "v-STEP_0": {
+      "name": "STEP_0",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "x0_o"
+      ],
+      "subVars": {}
+    },
+    "v-INIT": {
+      "name": "INIT",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "p1_in",
+        "in_i",
+        "in_s"
+      ],
+      "subVars": {}
+    },
+    "v-ALM_SAFE": {
+      "name": "ALM_SAFE",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "a1_set",
+        "a2_rst",
+        "f1_a"
+      ],
+      "subVars": {}
+    },
+    "v-ALM_SENSOR": {
+      "name": "ALM_SENSOR",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "a3_set",
+        "a4_rst",
+        "f1_b"
+      ],
+      "subVars": {}
+    },
+    "v-ALM_A_TIMEOUT": {
+      "name": "ALM_A_TIMEOUT",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "a5_set",
+        "a6_rst",
+        "f1_c",
+        "c3_a"
+      ],
+      "subVars": {}
+    },
+    "v-ALM_R_TIMEOUT": {
+      "name": "ALM_R_TIMEOUT",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "a7_set",
+        "a8_rst",
+        "f1_d",
+        "c3_r"
+      ],
+      "subVars": {}
+    },
+    "v-ALM_COM": {
+      "name": "ALM_COM",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "c1_o"
+      ],
+      "subVars": {}
+    },
+    "v-TR01": {
+      "name": "TR01",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "tr01_o",
+        "d01_tr"
+      ],
+      "subVars": {}
+    },
+    "v-TR12": {
+      "name": "TR12",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "tr12_o",
+        "d12_tr"
+      ],
+      "subVars": {}
+    },
+    "v-TR23": {
+      "name": "TR23",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "tr23_o",
+        "d23_tr"
+      ],
+      "subVars": {}
+    },
+    "v-TR31": {
+      "name": "TR31",
+      "parrent": "",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "tr31_o",
+        "d31_tr",
+        "c2_tr"
+      ],
+      "subVars": {}
+    },
+    "v-TON_A": {
+      "name": "TON_A",
+      "parrent": "",
+      "type": "Timer",
+      "value": null,
+      "usedBy": [
+        "t1_t"
+      ],
+      "subVars": {
+        "PT": "v-TON_A-PT",
+        "ET": "v-TON_A-ET",
+        "IN": "v-TON_A-IN",
+        "R": "v-TON_A-R",
+        "Q": "v-TON_A-Q"
+      }
+    },
+    "v-TON_A-PT": {
+      "name": "TON_A.PT",
+      "parrent": "v-TON_A",
+      "type": "Time",
+      "value": 3000,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-TON_A-ET": {
+      "name": "TON_A.ET",
+      "parrent": "v-TON_A",
+      "type": "Time",
+      "value": 0,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-TON_A-IN": {
+      "name": "TON_A.IN",
+      "parrent": "v-TON_A",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-TON_A-R": {
+      "name": "TON_A.R",
+      "parrent": "v-TON_A",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-TON_A-Q": {
+      "name": "TON_A.Q",
+      "parrent": "v-TON_A",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "a5_q"
+      ],
+      "subVars": {}
+    },
+    "v-TON_R": {
+      "name": "TON_R",
+      "parrent": "",
+      "type": "Timer",
+      "value": null,
+      "usedBy": [
+        "t2_t"
+      ],
+      "subVars": {
+        "PT": "v-TON_R-PT",
+        "ET": "v-TON_R-ET",
+        "IN": "v-TON_R-IN",
+        "R": "v-TON_R-R",
+        "Q": "v-TON_R-Q"
+      }
+    },
+    "v-TON_R-PT": {
+      "name": "TON_R.PT",
+      "parrent": "v-TON_R",
+      "type": "Time",
+      "value": 3000,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-TON_R-ET": {
+      "name": "TON_R.ET",
+      "parrent": "v-TON_R",
+      "type": "Time",
+      "value": 0,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-TON_R-IN": {
+      "name": "TON_R.IN",
+      "parrent": "v-TON_R",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-TON_R-R": {
+      "name": "TON_R.R",
+      "parrent": "v-TON_R",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-TON_R-Q": {
+      "name": "TON_R.Q",
+      "parrent": "v-TON_R",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [
+        "a7_q"
+      ],
+      "subVars": {}
+    },
+    "v-C_PROD": {
+      "name": "C_PROD",
+      "parrent": "",
+      "type": "Counter",
+      "value": null,
+      "usedBy": [
+        "c2_c"
+      ],
+      "subVars": {
+        "PV": "v-C_PROD-PV",
+        "CV": "v-C_PROD-CV",
+        "CU": "v-C_PROD-CU",
+        "CD": "v-C_PROD-CD",
+        "R": "v-C_PROD-R",
+        "LD": "v-C_PROD-LD",
+        "QU": "v-C_PROD-QU",
+        "QD": "v-C_PROD-QD"
+      }
+    },
+    "v-C_PROD-PV": {
+      "name": "C_PROD.PV",
+      "parrent": "v-C_PROD",
+      "type": "Number",
+      "value": 9999,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_PROD-CV": {
+      "name": "C_PROD.CV",
+      "parrent": "v-C_PROD",
+      "type": "Number",
+      "value": 0,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_PROD-CU": {
+      "name": "C_PROD.CU",
+      "parrent": "v-C_PROD",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_PROD-CD": {
+      "name": "C_PROD.CD",
+      "parrent": "v-C_PROD",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_PROD-R": {
+      "name": "C_PROD.R",
+      "parrent": "v-C_PROD",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_PROD-LD": {
+      "name": "C_PROD.LD",
+      "parrent": "v-C_PROD",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_PROD-QU": {
+      "name": "C_PROD.QU",
+      "parrent": "v-C_PROD",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_PROD-QD": {
+      "name": "C_PROD.QD",
+      "parrent": "v-C_PROD",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_TIMEOUT": {
+      "name": "C_TIMEOUT",
+      "parrent": "",
+      "type": "Counter",
+      "value": null,
+      "usedBy": [
+        "c3_c"
+      ],
+      "subVars": {
+        "PV": "v-C_TIMEOUT-PV",
+        "CV": "v-C_TIMEOUT-CV",
+        "CU": "v-C_TIMEOUT-CU",
+        "CD": "v-C_TIMEOUT-CD",
+        "R": "v-C_TIMEOUT-R",
+        "LD": "v-C_TIMEOUT-LD",
+        "QU": "v-C_TIMEOUT-QU",
+        "QD": "v-C_TIMEOUT-QD"
+      }
+    },
+    "v-C_TIMEOUT-PV": {
+      "name": "C_TIMEOUT.PV",
+      "parrent": "v-C_TIMEOUT",
+      "type": "Number",
+      "value": 9999,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_TIMEOUT-CV": {
+      "name": "C_TIMEOUT.CV",
+      "parrent": "v-C_TIMEOUT",
+      "type": "Number",
+      "value": 0,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_TIMEOUT-CU": {
+      "name": "C_TIMEOUT.CU",
+      "parrent": "v-C_TIMEOUT",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_TIMEOUT-CD": {
+      "name": "C_TIMEOUT.CD",
+      "parrent": "v-C_TIMEOUT",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_TIMEOUT-R": {
+      "name": "C_TIMEOUT.R",
+      "parrent": "v-C_TIMEOUT",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_TIMEOUT-LD": {
+      "name": "C_TIMEOUT.LD",
+      "parrent": "v-C_TIMEOUT",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_TIMEOUT-QU": {
+      "name": "C_TIMEOUT.QU",
+      "parrent": "v-C_TIMEOUT",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    },
+    "v-C_TIMEOUT-QD": {
+      "name": "C_TIMEOUT.QD",
+      "parrent": "v-C_TIMEOUT",
+      "type": "Bool",
+      "value": false,
+      "usedBy": [],
+      "subVars": {}
+    }
+  }
+}

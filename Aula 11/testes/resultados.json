@@ -1,0 +1,1491 @@
+{
+ "tema": "tp11-celula",
+ "verificacaoUtc": "2026-11-30T01:50:38Z",
+ "execucaoNativaUtc": "2026-11-29T23:35:50.466Z",
+ "bundle": "index-CrY_-lty.js",
+ "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+ "tick_ms": 66,
+ "sha256": {
+  "programas": {
+   "tp11-celula.json": "412954806efbf5c0813dec9464321ce3f3451d544f3ba733d8df7a45e8f7ddab"
+  },
+  "casos.json": "fc4b05ae502d4287c4d91e1aa488b35c7c5f271b778e7fae328b28501104552f",
+  "mutantes": {
+   "mut1-safe-sem-g1.json": "bce36b632de724dd9bc02e43feed6a6508a0438461e5150b7f9c0c28e3323340",
+   "mut2-sem-intertravamento.json": "27154dbc2beab8540b18fdcd224d5eb76f2cbc8b53f38f26d9c48834f0d8b746",
+   "mut3-safe-com-fault.json": "11e826573c861e275e2e0776a36b5285928d4ebe83309b0805d6dfdc1240c963",
+   "mut4-start-sem-borda.json": "8622efa2e443b3fd7ee95537ebf49d97927ec8fdb46bee07bd463ea5901e6798",
+   "mut5-timeout-retentivo.json": "893eda787e71d1ed526be509c6b40356cf4f6a61c51bb8dbd39e2a7b29ab2384",
+   "mut6-stop-sem-prioridade.json": "30f2b7d1884db345a6fde541e474610df1fc511e57cf8003c950bdaaac6c2335",
+   "mut7-manual-sem-limite.json": "2e1d68bdb0cff8bf506b31677634490396f3867d1386ad5020c734fe6d0b362e",
+   "mut8-sem-init.json": "867ad385cfbb8a7e9bab43b0aa91859136200dde36ec5aa9236e2559f2662af7",
+   "mut9-partida-no-reset.json": "6a1cf65420af98fb30f5d784fe1c4a9833e061fcd67b006b86be13040a0bf134",
+   "mut10-partida-sem-b2.json": "986c9e17910afa6af171d9019b4f269d3a808ee0bb9131b2805d2eeacd8c0ea0",
+   "mut11-manual-sem-arme.json": "cd67a9d9e94f751d3917f0b379bb9283c80096276c0dde3ce2519ec4ceb2b54f",
+   "mut12-reset-por-nivel.json": "c692cf94a03ce777751a5796fceccaefd9df56ba91a4de05a2c8a58fa1ee682e"
+  },
+  "ferramentas": {
+   "ladder.py": "4197de18ef6ad2d54725e96962dc7bd1d7728f8e188bd826c77aa65ff20c4a21",
+   "interpreta.py": "8188e5e45ccaaebf4f93237d1a5b0cce15470c0441f8dbc79881c9800dfa5234",
+   "casos_util.py": "e9ae78e21eeff0b0f692f49badfbcd1f86d43224923b8ec7b124df0a582e1b2b",
+   "gera.py": "1da7218cd5c33be9ec721eee8b144d6b62526a14ad8f4e119f6d40c18d67ca99",
+   "verifica.py": "a1f6c8f24f6492192a58b59816f6964292d6b5d5febc30be13cccc1bc6b111e1",
+   "testa_nativo.mjs": "66b3bc511cbb7d0edc7f78d210a5d13f1f49a8f1a9579ecc8712142cda965669",
+   "cdp.mjs": "d1a4140605173f5365050b4cda04b4148f93023d9892cb9cecff37f2f45b8ebb",
+   "captura.mjs": "897112eb88dd6b9a61520c7bf7806a875007369657d4f9559e017e9766be29e3",
+   "temas/tp11-celula/tema.py": "ddb981a9f8ac2b5762fdf1b902a7a35c6fe05a352695bf73fac9d016c244c041"
+  }
+ },
+ "resumo": {
+  "C": {
+   "titulo": "célula de separação e transferência (núcleo integrado)",
+   "publicado": true,
+   "sequencias": 13,
+   "casos": 66,
+   "passam": 66,
+   "varreduras": 270
+  }
+ },
+ "interpretador": {
+  "C": {
+   "registros_de_varredura": 3510,
+   "identicos": 3510
+  }
+ },
+ "invariantes": {
+  "C": {
+   "varreduras": 270,
+   "itens": [
+    {
+     "id": "INV-1",
+     "descricao": "Y1 e Y2 nunca ligados juntos",
+     "violacoes": 0
+    },
+    {
+     "id": "INV-2",
+     "descricao": "no máximo uma etapa ativa (STEP_T, STEP_A, STEP_R); STEP_0 = nenhuma e sem FAULT (X0 e X4 exclusivas)",
+     "violacoes": 0
+    },
+    {
+     "id": "INV-3",
+     "descricao": "sem SAFE, M1 = Y1 = Y2 = 0 na mesma varredura",
+     "violacoes": 0
+    },
+    {
+     "id": "INV-4",
+     "descricao": "com FAULT, M1 = Y1 = Y2 = 0",
+     "violacoes": 0
+    },
+    {
+     "id": "INV-5",
+     "descricao": "Y1 só sem B3; Y2 só sem B2",
+     "violacoes": 0
+    },
+    {
+     "id": "INV-6",
+     "descricao": "RUN só sobe numa varredura com borda de START, INIT da varredura anterior, sem reset e com B2·¬B3",
+     "violacoes": 0
+    },
+    {
+     "id": "INV-7",
+     "descricao": "M1 só no transporte com RUN ou no manual armado com JOG_M1, B2 e ¬B3",
+     "violacoes": 0
+    },
+    {
+     "id": "INV-8",
+     "descricao": "STOP acionado: M1 = Y1 = Y2 = 0 na mesma varredura",
+     "violacoes": 0
+    }
+   ]
+  }
+ },
+ "mutantes": {
+  "MUT1": {
+   "programa": "C",
+   "descricao": "SAFE sem G1_OK: abrir a proteção não para o cilindro",
+   "deve_reprovar": [
+    "T03"
+   ],
+   "so_estes": false,
+   "reprovou_em": 14,
+   "casos_reprovados": [
+    "T03",
+    "T03b",
+    "T05a",
+    "T05b",
+    "T05c",
+    "T05d",
+    "T08m",
+    "T08n",
+    "T13a",
+    "T13b",
+    "T13c",
+    "T13d",
+    "T14a",
+    "T14b"
+   ],
+   "invariantes_violadas": [],
+   "resultado": "REPROVADO COMO ESPERADO"
+  },
+  "MUT2": {
+   "programa": "C",
+   "descricao": "sem intertravamento Y1/Y2: os dois JOGs juntos ligam avanço e retorno",
+   "deve_reprovar": [
+    "T08c"
+   ],
+   "so_estes": false,
+   "reprovou_em": 1,
+   "casos_reprovados": [
+    "T08c"
+   ],
+   "invariantes_violadas": [
+    "INV-1"
+   ],
+   "resultado": "REPROVADO COMO ESPERADO"
+  },
+  "MUT3": {
+   "programa": "C",
+   "descricao": "SAFE com ¬FAULT (como no gabarito): o reset não apaga a falha",
+   "deve_reprovar": [
+    "T05b"
+   ],
+   "so_estes": false,
+   "reprovou_em": 21,
+   "casos_reprovados": [
+    "T03b",
+    "T05b",
+    "T05c",
+    "T05d",
+    "T05e",
+    "T05f",
+    "T05g",
+    "T05h",
+    "T05i",
+    "T10c",
+    "T12b",
+    "T12c",
+    "T12d",
+    "T13a",
+    "T13b",
+    "T13c",
+    "T13d",
+    "T13e",
+    "T14b",
+    "T14c",
+    "T14d"
+   ],
+   "invariantes_violadas": [],
+   "resultado": "REPROVADO COMO ESPERADO"
+  },
+  "MUT4": {
+   "programa": "C",
+   "descricao": "START pelo nível: com START mantido, o ciclo parte sozinho depois do reset",
+   "deve_reprovar": [
+    "T13b"
+   ],
+   "so_estes": false,
+   "reprovou_em": 4,
+   "casos_reprovados": [
+    "T12c",
+    "T12f",
+    "T13b",
+    "T13d"
+   ],
+   "invariantes_violadas": [
+    "INV-6"
+   ],
+   "resultado": "REPROVADO COMO ESPERADO"
+  },
+  "MUT5": {
+   "programa": "C",
+   "descricao": "TON_A retentivo (não zera fora da etapa): a falha volta depois do reset",
+   "deve_reprovar": [
+    "T05i"
+   ],
+   "so_estes": false,
+   "reprovou_em": 2,
+   "casos_reprovados": [
+    "T04c",
+    "T05i"
+   ],
+   "invariantes_violadas": [],
+   "resultado": "REPROVADO COMO ESPERADO"
+  },
+  "MUT6": {
+   "programa": "C",
+   "descricao": "STOP só na partida: o selo de RUN passa por fora e o STOP não para o ciclo",
+   "deve_reprovar": [
+    "T11a"
+   ],
+   "so_estes": false,
+   "reprovou_em": 6,
+   "casos_reprovados": [
+    "T06d",
+    "T06e",
+    "T11a",
+    "T11b",
+    "T11c",
+    "T11d"
+   ],
+   "invariantes_violadas": [
+    "INV-8"
+   ],
+   "resultado": "REPROVADO COMO ESPERADO"
+  },
+  "MUT7": {
+   "programa": "C",
+   "descricao": "sem os limites B3/B2 nas válvulas: o JOG empurra além do fim de curso",
+   "deve_reprovar": [
+    "T08b"
+   ],
+   "so_estes": false,
+   "reprovou_em": 3,
+   "casos_reprovados": [
+    "T05f",
+    "T08b",
+    "T08j"
+   ],
+   "invariantes_violadas": [
+    "INV-5"
+   ],
+   "resultado": "REPROVADO COMO ESPERADO"
+  },
+  "MUT8": {
+   "programa": "C",
+   "descricao": "sem INIT: START mantido na energização parte o ciclo",
+   "deve_reprovar": [
+    "T12e"
+   ],
+   "so_estes": false,
+   "reprovou_em": 2,
+   "casos_reprovados": [
+    "T12e",
+    "T12f"
+   ],
+   "invariantes_violadas": [
+    "INV-6"
+   ],
+   "resultado": "REPROVADO COMO ESPERADO"
+  },
+  "MUT9": {
+   "programa": "C",
+   "descricao": "borda de START aceita na varredura do reset",
+   "deve_reprovar": [
+    "T13c"
+   ],
+   "so_estes": false,
+   "reprovou_em": 2,
+   "casos_reprovados": [
+    "T13c",
+    "T13d"
+   ],
+   "invariantes_violadas": [
+    "INV-6"
+   ],
+   "resultado": "REPROVADO COMO ESPERADO"
+  },
+  "MUT10": {
+   "programa": "C",
+   "descricao": "partida sem exigir o cilindro recuado: RUN sela fora de B2",
+   "deve_reprovar": [
+    "T05d",
+    "T11b"
+   ],
+   "so_estes": false,
+   "reprovou_em": 4,
+   "casos_reprovados": [
+    "T05d",
+    "T11b",
+    "T11c",
+    "T11d"
+   ],
+   "invariantes_violadas": [
+    "INV-6"
+   ],
+   "resultado": "REPROVADO COMO ESPERADO"
+  },
+  "MUT11": {
+   "programa": "C",
+   "descricao": "manual sem MAN_ARM: JOG mantido volta a mover depois do STOP ou da volta da HMI",
+   "deve_reprovar": [
+    "T08f",
+    "T08i"
+   ],
+   "so_estes": false,
+   "reprovou_em": 2,
+   "casos_reprovados": [
+    "T08f",
+    "T08i"
+   ],
+   "invariantes_violadas": [],
+   "resultado": "REPROVADO COMO ESPERADO"
+  },
+  "MUT12": {
+   "programa": "C",
+   "descricao": "reset pelo nível: reset mantido apaga a falha assim que a causa some, sem pulso novo",
+   "deve_reprovar": [
+    "T14b"
+   ],
+   "so_estes": false,
+   "reprovou_em": 1,
+   "casos_reprovados": [
+    "T14b"
+   ],
+   "invariantes_violadas": [],
+   "resultado": "REPROVADO COMO ESPERADO"
+  }
+ },
+ "capturas": {
+  "dateUtc": "2026-11-29T23:36:24.700Z",
+  "metodo": "Programa original importado; estado decisivo alcançado pelos passos de casos.json (mesmo método do executor nativo); relógio de varredura da interface suspenso e simulação ligada só para a captura; janela de 1600×1000 com a área do diagrama posicionada; conferências: estado estável durante a captura, tabela de tags exibida = store, valores decisivos do caso. PNG gravado apenas se as três passam.",
+  "itens": [
+   {
+    "arquivo": "01-t01-start.png",
+    "programa": "C",
+    "caso": "T01",
+    "varreduras_no_passo": null,
+    "sha256": "6a10690cfa83af7d107f0b1a15cf5b975d9b885ebffed8d6f72706dfa0edd813",
+    "ok": true
+   },
+   {
+    "arquivo": "02-t02-b1-avanco.png",
+    "programa": "C",
+    "caso": "T02",
+    "varreduras_no_passo": null,
+    "sha256": "4130332bfcc149a818191a51808bee2e18abf50b0e5aa1367812a57f27a7f987",
+    "ok": true
+   },
+   {
+    "arquivo": "03-t03-g1-aberta.png",
+    "programa": "C",
+    "caso": "T03",
+    "varreduras_no_passo": null,
+    "sha256": "f21b802adf796bada57f687aed93bbbd876842be358be2d578448ff1216663d7",
+    "ok": true
+   },
+   {
+    "arquivo": "04-t04-timeout-avanco.png",
+    "programa": "C",
+    "caso": "T04b",
+    "varreduras_no_passo": null,
+    "sha256": "dd6b1fb04e4cc3ca83998587039bf67b4277e9c63bbcab624eb90beef5cc4fbc",
+    "ok": true
+   },
+   {
+    "arquivo": "05-t05-rearme-start.png",
+    "programa": "C",
+    "caso": "T05g",
+    "varreduras_no_passo": null,
+    "sha256": "6a10690cfa83af7d107f0b1a15cf5b975d9b885ebffed8d6f72706dfa0edd813",
+    "ok": true
+   },
+   {
+    "arquivo": "06-t06-hmi-perdida.png",
+    "programa": "C",
+    "caso": "T06b",
+    "varreduras_no_passo": null,
+    "sha256": "120e3eef907adbd4e412af301a7482ed425504f2647f03aeb0b523aba63d52ce",
+    "ok": true
+   },
+   {
+    "arquivo": "07-t07-retorno.png",
+    "programa": "C",
+    "caso": "T07a",
+    "varreduras_no_passo": null,
+    "sha256": "68fe3957d53f216f8529241b01d08a8d3f46b5b89592a06a91c1881ea10d9425",
+    "ok": true
+   },
+   {
+    "arquivo": "08-t08-manual-stop.png",
+    "programa": "C",
+    "caso": "T08e",
+    "varreduras_no_passo": null,
+    "sha256": "ee07c6b31ead611bf8df18c898a99440f8fe2cee06132f8536bb936c26885d55",
+    "ok": true
+   },
+   {
+    "arquivo": "09-t10-falha-sensor.png",
+    "programa": "C",
+    "caso": "T10a",
+    "varreduras_no_passo": null,
+    "sha256": "6e4aa44f84d50c1b2b73d0ea58a4781db9bb494f79dfbeb357aafb01424f337e",
+    "ok": true
+   },
+   {
+    "arquivo": "10-t13-reset-e-start.png",
+    "programa": "C",
+    "caso": "T13c",
+    "varreduras_no_passo": null,
+    "sha256": "d053dcc8dca855c2e4964b0c141a6258b6f3d0473f6bac92d38e9d36e556e553",
+    "ok": true
+   },
+   {
+    "arquivo": "11-t14-reset-mantido.png",
+    "programa": "C",
+    "caso": "T14b",
+    "varreduras_no_passo": null,
+    "sha256": "9d7a530b07e53562a2d8d031148123b57300935e8b1ec0222ecb1e04b2c840df",
+    "ok": true
+   }
+  ]
+ },
+ "passos": [
+  {
+   "programa": "C",
+   "sequencia": "SEQ-NOMINAL",
+   "id": "pNi",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-NOMINAL",
+   "id": "T01",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-NOMINAL",
+   "id": "T01b",
+   "prep": false,
+   "varreduras": 5,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-NOMINAL",
+   "id": "T02",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-NOMINAL",
+   "id": "pNsai",
+   "prep": true,
+   "varreduras": 3,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-NOMINAL",
+   "id": "T07a",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-NOMINAL",
+   "id": "pNret",
+   "prep": true,
+   "varreduras": 3,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-NOMINAL",
+   "id": "T07b",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-NOMINAL",
+   "id": "T07c",
+   "prep": false,
+   "varreduras": 3,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-B1-PRESO",
+   "id": "pPi",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-B1-PRESO",
+   "id": "pPst",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-B1-PRESO",
+   "id": "pPst0",
+   "prep": true,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-B1-PRESO",
+   "id": "pPb1",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-B1-PRESO",
+   "id": "pPsai",
+   "prep": true,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-B1-PRESO",
+   "id": "pPb3",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-B1-PRESO",
+   "id": "pPret",
+   "prep": true,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-B1-PRESO",
+   "id": "pPb2",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-B1-PRESO",
+   "id": "T07d",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "pGi",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "pGst",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "pGst0",
+   "prep": true,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "pGb1",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "pGsai",
+   "prep": true,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "T03",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "T03b",
+   "prep": false,
+   "varreduras": 3,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "T05a",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "pGs0",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "T05b",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "T05c",
+   "prep": false,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "T05d",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "pGs1",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "pGman",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "T05e",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "T05f",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "pGaut",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-G1",
+   "id": "T05g",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-A",
+   "id": "pAi",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-A",
+   "id": "pAst",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-A",
+   "id": "pAst0",
+   "prep": true,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-A",
+   "id": "pAb1",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-A",
+   "id": "T04a",
+   "prep": false,
+   "varreduras": 45,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-A",
+   "id": "T04b",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-A",
+   "id": "T04c",
+   "prep": false,
+   "varreduras": 3,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-A",
+   "id": "T05h",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-A",
+   "id": "T05i",
+   "prep": false,
+   "varreduras": 3,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-R",
+   "id": "pRi",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-R",
+   "id": "pRst",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-R",
+   "id": "pRst0",
+   "prep": true,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-R",
+   "id": "pRb1",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-R",
+   "id": "pRsai",
+   "prep": true,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-R",
+   "id": "pRb3",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-R",
+   "id": "T09a",
+   "prep": false,
+   "varreduras": 45,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-TIMEOUT-R",
+   "id": "T09b",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-SENSOR",
+   "id": "pSi",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-SENSOR",
+   "id": "pSst",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-SENSOR",
+   "id": "pSst0",
+   "prep": true,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-SENSOR",
+   "id": "T10a",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-SENSOR",
+   "id": "T10b",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-SENSOR",
+   "id": "pSr0",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-SENSOR",
+   "id": "pSb3",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-SENSOR",
+   "id": "T10c",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-HMI",
+   "id": "pHi",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-HMI",
+   "id": "pHst",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-HMI",
+   "id": "pHst0",
+   "prep": true,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-HMI",
+   "id": "T06a",
+   "prep": false,
+   "varreduras": 3,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-HMI",
+   "id": "T06b",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-HMI",
+   "id": "T06c",
+   "prep": false,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-HMI",
+   "id": "T06d",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-HMI",
+   "id": "T06e",
+   "prep": false,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "pMi",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "pMarm",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "T08a",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "pMsai",
+   "prep": true,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "T08b",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "pMmeio",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "T08c",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "T08d",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "T08e",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "T08f",
+   "prep": false,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "pMsolta",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "T08g",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "T08h",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "T08i",
+   "prep": false,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "pMsolta2",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "pMret",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "T08j",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "pMm0",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "T08k",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "T08l",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "pMb2",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "T08m",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-MANUAL",
+   "id": "T08n",
+   "prep": false,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-STOP",
+   "id": "pTi",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-STOP",
+   "id": "pTst",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-STOP",
+   "id": "pTst0",
+   "prep": true,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-STOP",
+   "id": "pTb1",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-STOP",
+   "id": "pTsai",
+   "prep": true,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-STOP",
+   "id": "T11a",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-STOP",
+   "id": "pTs1",
+   "prep": true,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-STOP",
+   "id": "T11b",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-STOP",
+   "id": "pTs0",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-STOP",
+   "id": "T11c",
+   "prep": false,
+   "varreduras": 3,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-STOP",
+   "id": "T11d",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-STOP",
+   "id": "T11e",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-ENERGIA-E0",
+   "id": "pEi",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-ENERGIA-E0",
+   "id": "T12a",
+   "prep": false,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-ENERGIA-E0",
+   "id": "T12b",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-ENERGIA-E0",
+   "id": "T12c",
+   "prep": false,
+   "varreduras": 3,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-ENERGIA-E0",
+   "id": "pEs0",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-ENERGIA-E0",
+   "id": "T12d",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-ENERGIA-OK",
+   "id": "T12e",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-ENERGIA-OK",
+   "id": "T12f",
+   "prep": false,
+   "varreduras": 3,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-ENERGIA-OK",
+   "id": "pOs0",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-ENERGIA-OK",
+   "id": "T12g",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-START",
+   "id": "pKi",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-START",
+   "id": "pKg0",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-START",
+   "id": "pKg1",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-START",
+   "id": "T13a",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-START",
+   "id": "T13b",
+   "prep": false,
+   "varreduras": 3,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-START",
+   "id": "pKg2",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-START",
+   "id": "pKg3",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-START",
+   "id": "T13c",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-START",
+   "id": "T13d",
+   "prep": false,
+   "varreduras": 2,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-START",
+   "id": "pKs0",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-START",
+   "id": "T13e",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-MANTIDO",
+   "id": "pZi",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-MANTIDO",
+   "id": "pZg0",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-MANTIDO",
+   "id": "T14a",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-MANTIDO",
+   "id": "T14b",
+   "prep": false,
+   "varreduras": 3,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-MANTIDO",
+   "id": "pZr0",
+   "prep": true,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-MANTIDO",
+   "id": "T14c",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  },
+  {
+   "programa": "C",
+   "sequencia": "SEQ-RESET-MANTIDO",
+   "id": "T14d",
+   "prep": false,
+   "varreduras": 1,
+   "situacao": "PASSA"
+  }
+ ],
+ "aprovado": true
+}

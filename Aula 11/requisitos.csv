@@ -1,0 +1,11 @@
+﻿id,descricao,rungs,casos,status
+R01,M1 só opera com a emergência normal e a proteção fechada,"S1, P2, O1","T01, T03, T08m",verificado (testes.csv)
+R02,B1 para a esteira e inicia o avanço,"TR12, D12, O1, O2",T02,verificado (testes.csv)
+R03,B3 inicia o retorno; B2 encerra o retorno e libera novo transporte,"TR23, TR31, D23, D31, O2, O3","T07a, T07b, T07c",verificado (testes.csv)
+R04,"manual com comandos individuais, limites, intertravamento e segurança","P3, O1–O3 (ramos manuais)","T08a–T08n, T05e, T05f",verificado (testes.csv)
+R05,timeout ou falha de sensor leva ao estado seguro com alarme,"T1, T2, A1, A3, A5, A7, F1","T03, T04a, T04b, T04c, T09a, T09b, T10a",verificado (testes.csv)
+R06,saída de falha só com reset e novo start deliberado,"A2, A4, A6, A8, P1, P2","T05a–T05d, T05g–T05i, T10b, T10c, T12a–T12d, T13a–T13e, T14a–T14d",verificado (testes.csv)
+P4,peça que não sai de B1 provoca novo avanço logo após o retorno,TR12,T07d,verificado (testes.csv)
+P6,STOP e troca de modo são parada de ciclo (não falha),"P2, D00","T11a, T11e, T06d",verificado (testes.csv)
+P8,"perda da HMI: automático continua, comandos da HMI ignorados, manual para","S2, P3, C1, ramos manuais","T06a–T06e, T08h, T08i",verificado (testes.csv)
+P9/P10,START por borda; não vale na energização nem na varredura do reset,"P1, IN","T12e, T12f, T12g, T13c",verificado (testes.csv)

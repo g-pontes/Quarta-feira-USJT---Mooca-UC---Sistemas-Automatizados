@@ -1,0 +1,41 @@
+﻿endereco,tag,tipo,origem,descricao,estado_seguro
+I0.0,E0_OK,DI (NF),painel local,emergência em condição normal,0
+I0.1,G1_OK,DI (NF),campo,proteção fechada,0
+I0.2,B1,DI,campo,peça na estação,0
+I0.3,B2,DI,campo,cilindro recuado,1 exigido para partir (P5)
+I0.4,B3,DI,campo,cilindro avançado,0
+I0.5,STOP_OK,DI (NF),painel local,botão de parada não acionado,0
+I0.6,START,DI,painel local,botão de partida (conta a borda),0
+Q0.0,M1,DO,campo,motor da esteira,0
+Q0.1,Y1,DO,campo,válvula de avanço do cilindro,0
+Q0.2,Y2,DO,campo,válvula de retorno do cilindro,0
+M1.0,HMI_OK,MEM,driver da HMI,comunicação com a HMI válida,—
+M1.1,HMI_AUTO,MEM,HMI (escrita),"modo: 1 automático, 0 manual",0 (manual)
+M1.2,HMI_RESET,MEM,HMI (escrita),reset de falha (pulso),0
+M1.3,HMI_JOG_M1,MEM,HMI (escrita),comando manual da esteira (segurar),0
+M1.4,HMI_JOG_AV,MEM,HMI (escrita),comando manual de avanço (segurar),0
+M1.5,HMI_JOG_RET,MEM,HMI (escrita),comando manual de retorno (segurar),0
+M0.0,SAFE,MEM,lógica,permissivo físico E0_OK · G1_OK,0
+M0.1,RUN,MEM,lógica,ciclo habilitado (selo),0
+M0.2,STEP_T,MEM,lógica,etapa X1 transporte,0
+M0.3,STEP_A,MEM,lógica,etapa X2 avanço,0
+M0.4,STEP_R,MEM,lógica,etapa X3 retorno,0
+M0.5,FAULT,MEM,lógica,falha ativa (etapa X4),—
+M0.6,STEP_0,MEM,lógica,etapa X0 parado (para a HMI),—
+M0.7,INIT,MEM,lógica,1 a partir da segunda varredura,—
+M0.8,MAN_ARM,MEM,lógica,manual armado (comandos soltos depois de STOP ou perda),0
+M0.9,RST_OK,MEM,lógica,reset aceito (borda de HMI_RESET · HMI_OK),0
+M0.10,START_P,MEM,lógica,borda válida de START,0
+M2.0,ALM_SAFE,MEM,lógica,alarme: perda de E0 ou G1,—
+M2.1,ALM_SENSOR,MEM,lógica,alarme: B2 e B3 juntos,—
+M2.2,ALM_A_TIMEOUT,MEM,lógica,alarme: avanço sem B3 em 3 s,—
+M2.3,ALM_R_TIMEOUT,MEM,lógica,alarme: retorno sem B2 em 3 s,—
+M2.4,ALM_COM,MEM,lógica,alarme: HMI perdida,—
+M3.0,TR01,MEM,lógica,transição X0→X1,—
+M3.1,TR12,MEM,lógica,transição X1→X2,—
+M3.2,TR23,MEM,lógica,transição X2→X3,—
+M3.3,TR31,MEM,lógica,transição X3→X1,—
+T0,TON_A,TON,lógica,"timeout de avanço, PT 3 s",—
+T1,TON_R,TON,lógica,"timeout de retorno, PT 3 s",—
+C0,C_PROD,CTU,lógica,peças separadas,—
+C1,C_TIMEOUT,CTU,lógica,timeouts (manutenção),—
